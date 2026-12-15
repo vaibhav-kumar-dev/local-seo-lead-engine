@@ -1,0 +1,237 @@
+{
+  "name": "Streetlevel lead engine (demo)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 6 * * 1-5"
+            }
+          ]
+        }
+      },
+      "id": "6f1c2a10-1d6e-4a51-9f7a-0c2b8d1e0a01",
+      "name": "Weekdays 6am",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.LEAD_ENGINE_URL }}/api/runs",
+        "options": {
+          "timeout": 120000
+        }
+      },
+      "id": "6f1c2a10-1d6e-4a51-9f7a-0c2b8d1e0a02",
+      "name": "Run pipeline",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        240,
+        0
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "c1",
+              "leftValue": "={{ $json.counts.drafts }}",
+              "rightValue": 0,
+              "operator": {
+                "type": "number",
+                "operation": "gt"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "6f1c2a10-1d6e-4a51-9f7a-0c2b8d1e0a03",
+      "name": "Drafts waiting?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        480,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $env.OWNER_EMAIL }}",
+        "subject": "={{ $json.counts.drafts }} outreach drafts are waiting for your OK",
+        "emailType": "text",
+        "message": "=Review them here: {{ $env.LEAD_ENGINE_URL }}/#approvals\nNothing is sent until you approve.",
+        "options": {}
+      },
+      "id": "6f1c2a10-1d6e-4a51-9f7a-0c2b8d1e0a04",
+      "name": "Email owner the review link",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.1,
+      "position": [
+        720,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "minutes",
+              "minutesInterval": 15
+            }
+          ]
+        }
+      },
+      "id": "6f1c2a10-1d6e-4a51-9f7a-0c2b8d1e0a05",
+      "name": "Every 15 minutes",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "url": "={{ $env.LEAD_ENGINE_URL }}/api/outbox",
+        "options": {}
+      },
+      "id": "6f1c2a10-1d6e-4a51-9f7a-0c2b8d1e0a06",
+      "name": "Get approved emails",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        240,
+        200
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $json.to }}",
+        "subject": "={{ $json.subject }}",
+        "emailType": "text",
+        "message": "={{ $json.body }}",
+        "options": {}
+      },
+      "id": "6f1c2a10-1d6e-4a51-9f7a-0c2b8d1e0a07",
+      "name": "Send from the outreach inbox",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.1,
+      "position": [
+        480,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.LEAD_ENGINE_URL }}/api/approvals/{{ $('Get approved emails').item.json.id }}/sent",
+        "options": {}
+      },
+      "id": "6f1c2a10-1d6e-4a51-9f7a-0c2b8d1e0a08",
+      "name": "Mark as sent",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        720,
+        200
+      ]
+    }
+  ],
+  "connections": {
+    "Weekdays 6am": {
+      "main": [
+        [
+          {
+            "node": "Run pipeline",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run pipeline": {
+      "main": [
+        [
+          {
+            "node": "Drafts waiting?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Drafts waiting?": {
+      "main": [
+        [
+          {
+            "node": "Email owner the review link",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        []
+      ]
+    },
+    "Every 15 minutes": {
+      "main": [
+        [
+          {
+            "node": "Get approved emails",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get approved emails": {
+      "main": [
+        [
+          {
+            "node": "Send from the outreach inbox",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send from the outreach inbox": {
+      "main": [
+        [
+          {
+            "node": "Mark as sent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "America/Chicago"
+  },
+  "pinData": {}
+}
