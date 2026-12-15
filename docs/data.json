@@ -1,0 +1,5165 @@
+{
+ "board": {
+  "audited": [
+   {
+    "id": "p13",
+    "name": "Lantern Electric Services",
+    "trade": "electrician",
+    "city": "Chattanooga",
+    "state": "TN",
+    "rank": {
+     "health": 53,
+     "gbp": 27,
+     "site": 26,
+     "opportunity": 47,
+     "tier": "hot"
+    },
+    "gaps": [
+     "gbp_reviews",
+     "gbp_replies",
+     "site_nap"
+    ],
+    "blocked": "Email check says invalid, not verified",
+    "reply": null,
+    "billing": null
+   },
+   {
+    "id": "p14",
+    "name": "Pinehollow Lawn & Garden",
+    "trade": "landscaper",
+    "city": "Lexington",
+    "state": "KY",
+    "rank": {
+     "health": 59,
+     "gbp": 22,
+     "site": 37,
+     "opportunity": 41,
+     "tier": "warm"
+    },
+    "gaps": [
+     "gbp_reviews",
+     "site_schema",
+     "gbp_hours"
+    ],
+    "blocked": "On the opt-out list",
+    "reply": null,
+    "billing": null
+   },
+   {
+    "id": "p06",
+    "name": "Fernbrook Landscapes",
+    "trade": "landscaper",
+    "city": "Knoxville",
+    "state": "TN",
+    "rank": {
+     "health": 78,
+     "gbp": 42,
+     "site": 36,
+     "opportunity": 22,
+     "tier": "cool"
+    },
+    "gaps": [
+     "site_schema",
+     "site_speed",
+     "gbp_posts"
+    ],
+    "blocked": "Email check says risky, not verified",
+    "reply": null,
+    "billing": null
+   },
+   {
+    "id": "p03",
+    "name": "Northpaw HVAC",
+    "trade": "hvac",
+    "city": "Omaha",
+    "state": "NE",
+    "rank": {
+     "health": 87,
+     "gbp": 45,
+     "site": 42,
+     "opportunity": 13,
+     "tier": "cool"
+    },
+    "gaps": [
+     "site_schema",
+     "gbp_posts"
+    ],
+    "blocked": "Site and profile are already in good shape",
+    "reply": null,
+    "billing": null
+   },
+   {
+    "id": "p16",
+    "name": "Fieldguard Pest Solutions",
+    "trade": "pest control",
+    "city": "Greenville",
+    "state": "SC",
+    "rank": {
+     "health": 95,
+     "gbp": 45,
+     "site": 50,
+     "opportunity": 5,
+     "tier": "cool"
+    },
+    "gaps": [
+     "gbp_posts"
+    ],
+    "blocked": "Site and profile are already in good shape",
+    "reply": null,
+    "billing": null
+   }
+  ],
+  "pending": [
+   {
+    "id": "p05",
+    "name": "Copperline Electric",
+    "trade": "electrician",
+    "city": "Spokane",
+    "state": "WA",
+    "rank": {
+     "health": 31,
+     "gbp": 12,
+     "site": 19,
+     "opportunity": 69,
+     "tier": "hot"
+    },
+    "gaps": [
+     "gbp_reviews",
+     "gbp_replies",
+     "site_schema"
+    ],
+    "blocked": null,
+    "reply": null,
+    "billing": null
+   },
+   {
+    "id": "p02",
+    "name": "Ridgeback Roofing Co.",
+    "trade": "roofer",
+    "city": "Tulsa",
+    "state": "OK",
+    "rank": {
+     "health": 54,
+     "gbp": 22,
+     "site": 32,
+     "opportunity": 46,
+     "tier": "hot"
+    },
+    "gaps": [
+     "gbp_reviews",
+     "gbp_replies",
+     "site_schema"
+    ],
+    "blocked": null,
+    "reply": null,
+    "billing": null
+   },
+   {
+    "id": "p01",
+    "name": "Kettle Creek Plumbing",
+    "trade": "plumber",
+    "city": "Boise",
+    "state": "ID",
+    "rank": {
+     "health": 55,
+     "gbp": 27,
+     "site": 28,
+     "opportunity": 45,
+     "tier": "hot"
+    },
+    "gaps": [
+     "gbp_reviews",
+     "gbp_replies",
+     "site_schema"
+    ],
+    "blocked": null,
+    "reply": null,
+    "billing": null
+   },
+   {
+    "id": "p08",
+    "name": "Quietnest Pest Control",
+    "trade": "pest control",
+    "city": "Columbus",
+    "state": "OH",
+    "rank": {
+     "health": 63,
+     "gbp": 26,
+     "site": 37,
+     "opportunity": 37,
+     "tier": "warm"
+    },
+    "gaps": [
+     "gbp_reviews",
+     "site_schema",
+     "gbp_photos"
+    ],
+    "blocked": null,
+    "reply": null,
+    "billing": null
+   },
+   {
+    "id": "p07",
+    "name": "Gearhouse Auto Repair",
+    "trade": "auto repair",
+    "city": "Fort Worth",
+    "state": "TX",
+    "rank": {
+     "health": 68,
+     "gbp": 42,
+     "site": 26,
+     "opportunity": 32,
+     "tier": "warm"
+    },
+    "gaps": [
+     "gbp_replies",
+     "site_nap",
+     "site_schema"
+    ],
+    "blocked": null,
+    "reply": null,
+    "billing": null
+   },
+   {
+    "id": "p15",
+    "name": "Torque Street Garage",
+    "trade": "auto repair",
+    "city": "Mesa",
+    "state": "AZ",
+    "rank": {
+     "health": 68,
+     "gbp": 37,
+     "site": 31,
+     "opportunity": 32,
+     "tier": "warm"
+    },
+    "gaps": [
+     "gbp_replies",
+     "site_schema",
+     "site_speed"
+    ],
+    "blocked": null,
+    "reply": null,
+    "billing": null
+   },
+   {
+    "id": "p04",
+    "name": "Bright Arbor Dental",
+    "trade": "dentist",
+    "city": "Raleigh",
+    "state": "NC",
+    "rank": {
+     "health": 69,
+     "gbp": 33,
+     "site": 36,
+     "opportunity": 31,
+     "tier": "warm"
+    },
+    "gaps": [
+     "gbp_replies",
+     "site_nap",
+     "site_speed"
+    ],
+    "blocked": null,
+    "reply": null,
+    "billing": null
+   }
+  ],
+  "sent": [
+   {
+    "id": "p17",
+    "name": "Harborview Smiles",
+    "trade": "dentist",
+    "city": "Portland",
+    "state": "ME",
+    "rank": {
+     "health": 69,
+     "gbp": 33,
+     "site": 36,
+     "opportunity": 31,
+     "tier": "warm"
+    },
+    "gaps": [
+     "gbp_replies",
+     "site_schema",
+     "site_speed"
+    ],
+    "blocked": null,
+    "reply": null,
+    "billing": null
+   },
+   {
+    "id": "p09",
+    "name": "Bluewater Pipe & Drain",
+    "trade": "plumber",
+    "city": "Tacoma",
+    "state": "WA",
+    "rank": {
+     "health": 81,
+     "gbp": 37,
+     "site": 44,
+     "opportunity": 19,
+     "tier": "cool"
+    },
+    "gaps": [
+     "gbp_replies",
+     "site_speed",
+     "gbp_posts"
+    ],
+    "blocked": null,
+    "reply": null,
+    "billing": null
+   }
+  ],
+  "replied": [
+   {
+    "id": "p10",
+    "name": "Summit Shingle Roofing",
+    "trade": "roofer",
+    "city": "Colorado Springs",
+    "state": "CO",
+    "rank": {
+     "health": 46,
+     "gbp": 12,
+     "site": 34,
+     "opportunity": 54,
+     "tier": "hot"
+    },
+    "gaps": [
+     "gbp_reviews",
+     "gbp_replies",
+     "site_schema"
+    ],
+    "blocked": null,
+    "reply": {
+     "label": "Interested",
+     "snippet": "Yes please send the audit. Can you also look at our reviews?"
+    },
+    "billing": null
+   },
+   {
+    "id": "p18",
+    "name": "Oakridge Climate Pros",
+    "trade": "hvac",
+    "city": "Little Rock",
+    "state": "AR",
+    "rank": {
+     "health": 46,
+     "gbp": 17,
+     "site": 29,
+     "opportunity": 54,
+     "tier": "hot"
+    },
+    "gaps": [
+     "gbp_reviews",
+     "gbp_replies",
+     "site_schema"
+    ],
+    "blocked": null,
+    "reply": {
+     "label": "Not now",
+     "snippet": "Busy season, maybe check back in March."
+    },
+    "billing": null
+   }
+  ],
+  "client": [
+   {
+    "id": "p12",
+    "name": "Maple Row Family Dentistry",
+    "trade": "dentist",
+    "city": "Madison",
+    "state": "WI",
+    "rank": {
+     "health": 73,
+     "gbp": 37,
+     "site": 36,
+     "opportunity": 27,
+     "tier": "warm"
+    },
+    "gaps": [
+     "gbp_replies",
+     "site_schema",
+     "site_speed"
+    ],
+    "blocked": null,
+    "reply": null,
+    "billing": {
+     "plan": "Local Growth Plus",
+     "monthly": 900,
+     "stripe": "active",
+     "provider": "Stripe (test mode)"
+    }
+   },
+   {
+    "id": "p11",
+    "name": "Cinder & Frost Heating",
+    "trade": "hvac",
+    "city": "Reno",
+    "state": "NV",
+    "rank": {
+     "health": 90,
+     "gbp": 45,
+     "site": 45,
+     "opportunity": 10,
+     "tier": "cool"
+    },
+    "gaps": [
+     "gbp_posts",
+     "site_meta"
+    ],
+    "blocked": null,
+    "reply": null,
+    "billing": {
+     "plan": "Local Growth",
+     "monthly": 650,
+     "stripe": "active",
+     "provider": "Stripe (test mode)"
+    }
+   }
+  ]
+ },
+ "prospects": {
+  "p01": {
+   "id": "p01",
+   "name": "Kettle Creek Plumbing",
+   "trade": "plumber",
+   "city": "Boise",
+   "state": "ID",
+   "tz_offset": -7,
+   "phone": "(208) 555-0101",
+   "website": "https://kettlecreekplumbing.example",
+   "gbp": {
+    "primary_category": "Plumber",
+    "hours_set": true,
+    "photos": 57,
+    "reviews": 23,
+    "rating": 4.7,
+    "review_response_rate": 0.13,
+    "last_post_days": 208,
+    "description": true,
+    "services_listed": true
+   },
+   "site": {
+    "ssl": true,
+    "title": "Home | Kettle Creek Plumbing",
+    "meta_description": "Kettle Creek Plumbing serves Boise and nearby areas. Call for same-week service.",
+    "h1": "Boise's trusted plumber",
+    "localbusiness_schema": false,
+    "nap_matches_gbp": true,
+    "mobile_lcp_s": 3.8,
+    "click_to_call": true
+   },
+   "competitors": [
+    {
+     "name": "Redline Plumber Pros",
+     "rating": 4.7,
+     "reviews": 253
+    },
+    {
+     "name": "Evergreen Plumber Co.",
+     "rating": 4.5,
+     "reviews": 216
+    },
+    {
+     "name": "Prairie Plumber Group",
+     "rating": 4.6,
+     "reviews": 136
+    }
+   ],
+   "owner": {
+    "first_name": "Dana",
+    "email": "dana@kettlecreekplumbing.example",
+    "email_status": "verified"
+   },
+   "is_chain": false,
+   "opted_out": false,
+   "history": null,
+   "findings": [
+    {
+     "key": "gbp_category",
+     "area": "gbp",
+     "label": "Primary category matches the trade",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Primary category is \"Plumber\"",
+     "fix": "Set the primary category to \"Plumber\""
+    },
+    {
+     "key": "gbp_hours",
+     "area": "gbp",
+     "label": "Opening hours are set",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Opening hours are set",
+     "fix": "Add opening hours, including holiday hours"
+    },
+    {
+     "key": "gbp_photos",
+     "area": "gbp",
+     "label": "At least 10 real photos",
+     "passed": true,
+     "weight": 5,
+     "evidence": "57 photos on the profile",
+     "fix": "Add photos of the team, vans and finished jobs"
+    },
+    {
+     "key": "gbp_reviews",
+     "area": "gbp",
+     "label": "Review count close to the map-pack leaders",
+     "passed": false,
+     "weight": 10,
+     "evidence": "23 reviews, while the top 3 nearby average 202",
+     "fix": "Ask every finished job for a review with a short link"
+    },
+    {
+     "key": "gbp_rating",
+     "area": "gbp",
+     "label": "Rating of 4.3 or higher",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Rating is 4.7",
+     "fix": "Reply to low reviews and fix the cause"
+    },
+    {
+     "key": "gbp_replies",
+     "area": "gbp",
+     "label": "Owner replies to most reviews",
+     "passed": false,
+     "weight": 8,
+     "evidence": "The owner replied to 13% of reviews",
+     "fix": "Reply to every review within 2 days"
+    },
+    {
+     "key": "gbp_posts",
+     "area": "gbp",
+     "label": "Google post in the last 30 days",
+     "passed": false,
+     "weight": 5,
+     "evidence": "Last Google post was 208 days ago",
+     "fix": "Post one offer or job photo every week"
+    },
+    {
+     "key": "gbp_description",
+     "area": "gbp",
+     "label": "Business description filled in",
+     "passed": true,
+     "weight": 4,
+     "evidence": "Description is filled in",
+     "fix": "Write a 600-character description with services and areas"
+    },
+    {
+     "key": "gbp_services",
+     "area": "gbp",
+     "label": "Services listed",
+     "passed": true,
+     "weight": 3,
+     "evidence": "Services are listed",
+     "fix": "List every service with a short description"
+    },
+    {
+     "key": "site_ssl",
+     "area": "site",
+     "label": "Site loads over HTTPS",
+     "passed": true,
+     "weight": 6,
+     "evidence": "HTTPS works",
+     "fix": "Install an SSL certificate and redirect HTTP to HTTPS"
+    },
+    {
+     "key": "site_title",
+     "area": "site",
+     "label": "Home page title names the trade and city",
+     "passed": false,
+     "weight": 8,
+     "evidence": "Home page title is \"Home | Kettle Creek Plumbing\"",
+     "fix": "Use a title like \"Plumber in Boise, ID | Kettle Creek Plumbing\""
+    },
+    {
+     "key": "site_meta",
+     "area": "site",
+     "label": "Meta description present",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Meta description is set",
+     "fix": "Write a 150-character description with the city and a call to action"
+    },
+    {
+     "key": "site_h1",
+     "area": "site",
+     "label": "Main heading (H1) present",
+     "passed": true,
+     "weight": 4,
+     "evidence": "H1 is \"Boise's trusted plumber\"",
+     "fix": "Add one H1 that names the service and the city"
+    },
+    {
+     "key": "site_schema",
+     "area": "site",
+     "label": "LocalBusiness schema",
+     "passed": false,
+     "weight": 8,
+     "evidence": "No LocalBusiness schema on the home page",
+     "fix": "Add LocalBusiness JSON-LD with name, address, phone and hours"
+    },
+    {
+     "key": "site_nap",
+     "area": "site",
+     "label": "Name, address and phone match Google",
+     "passed": true,
+     "weight": 8,
+     "evidence": "Name, address and phone match the Google profile",
+     "fix": "Use the same name, address and phone everywhere"
+    },
+    {
+     "key": "site_speed",
+     "area": "site",
+     "label": "Mobile page loads in 2.5 s or less",
+     "passed": false,
+     "weight": 6,
+     "evidence": "Main content takes 3.8 s to load on mobile",
+     "fix": "Compress images and defer scripts that block the page"
+    },
+    {
+     "key": "site_call",
+     "area": "site",
+     "label": "Tap-to-call button on mobile",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Tap-to-call works",
+     "fix": "Add a sticky tap-to-call button for mobile visitors"
+    }
+   ],
+   "rank": {
+    "health": 55,
+    "gbp": 27,
+    "site": 28,
+    "opportunity": 45,
+    "tier": "hot"
+   },
+   "gaps": [
+    "gbp_reviews",
+    "gbp_replies",
+    "site_schema"
+   ],
+   "status": "pending",
+   "audited_at": "2026-12-15T11:00:00+00:00",
+   "draft": {
+    "id": "d-p01",
+    "prospect_id": "p01",
+    "status": "pending",
+    "created_at": "2026-12-15T11:00:00+00:00",
+    "subject": "Dana, 3 quick fixes for Kettle Creek Plumbing on Google",
+    "body": "Hi Dana,\n\nI looked at Kettle Creek Plumbing's Google listing and website this morning. 3 things stood out:\n\n1. 23 reviews, while the top 3 nearby average 202. Ask every finished job for a review with a short link.\n2. The owner replied to 13% of reviews. Reply to every review within 2 days.\n3. No LocalBusiness schema on the home page. Add LocalBusiness JSON-LD with name, address, phone and hours.\n\nEach one is a quick fix, and together they help you show up when people near Boise search for a plumber.\n\nWant the full one-page audit? It's free, no call needed.\n\nSam Rivera\nStreetlevel Local (demo agency)\n\nReply \"no thanks\" and I won't email again.",
+    "writer": "template",
+    "evidence_keys": [
+     "gbp_reviews",
+     "gbp_replies",
+     "site_schema"
+    ]
+   }
+  },
+  "p02": {
+   "id": "p02",
+   "name": "Ridgeback Roofing Co.",
+   "trade": "roofer",
+   "city": "Tulsa",
+   "state": "OK",
+   "tz_offset": -6,
+   "phone": "(918) 555-0102",
+   "website": "https://ridgebackroofingco.example",
+   "gbp": {
+    "primary_category": "Roofing contractor",
+    "hours_set": true,
+    "photos": 5,
+    "reviews": 41,
+    "rating": 4.7,
+    "review_response_rate": 0.03,
+    "last_post_days": null,
+    "description": true,
+    "services_listed": true
+   },
+   "site": {
+    "ssl": true,
+    "title": "Roofer in Tulsa, OK | Ridgeback Roofing Co.",
+    "meta_description": null,
+    "h1": "Tulsa's trusted roofer",
+    "localbusiness_schema": false,
+    "nap_matches_gbp": true,
+    "mobile_lcp_s": 1.4,
+    "click_to_call": false
+   },
+   "competitors": [
+    {
+     "name": "Trueline Roofing Pros",
+     "rating": 4.7,
+     "reviews": 128
+    },
+    {
+     "name": "Granite Roofing Co.",
+     "rating": 4.5,
+     "reviews": 228
+    },
+    {
+     "name": "Redline Roofing Group",
+     "rating": 4.7,
+     "reviews": 254
+    }
+   ],
+   "owner": {
+    "first_name": "Marcus",
+    "email": "marcus@ridgebackroofingco.example",
+    "email_status": "verified"
+   },
+   "is_chain": false,
+   "opted_out": false,
+   "history": null,
+   "findings": [
+    {
+     "key": "gbp_category",
+     "area": "gbp",
+     "label": "Primary category matches the trade",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Primary category is \"Roofing contractor\"",
+     "fix": "Set the primary category to \"Roofing contractor\""
+    },
+    {
+     "key": "gbp_hours",
+     "area": "gbp",
+     "label": "Opening hours are set",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Opening hours are set",
+     "fix": "Add opening hours, including holiday hours"
+    },
+    {
+     "key": "gbp_photos",
+     "area": "gbp",
+     "label": "At least 10 real photos",
+     "passed": false,
+     "weight": 5,
+     "evidence": "5 photos on the profile",
+     "fix": "Add photos of the team, vans and finished jobs"
+    },
+    {
+     "key": "gbp_reviews",
+     "area": "gbp",
+     "label": "Review count close to the map-pack leaders",
+     "passed": false,
+     "weight": 10,
+     "evidence": "41 reviews, while the top 3 nearby average 203",
+     "fix": "Ask every finished job for a review with a short link"
+    },
+    {
+     "key": "gbp_rating",
+     "area": "gbp",
+     "label": "Rating of 4.3 or higher",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Rating is 4.7",
+     "fix": "Reply to low reviews and fix the cause"
+    },
+    {
+     "key": "gbp_replies",
+     "area": "gbp",
+     "label": "Owner replies to most reviews",
+     "passed": false,
+     "weight": 8,
+     "evidence": "The owner replied to 3% of reviews",
+     "fix": "Reply to every review within 2 days"
+    },
+    {
+     "key": "gbp_posts",
+     "area": "gbp",
+     "label": "Google post in the last 30 days",
+     "passed": false,
+     "weight": 5,
+     "evidence": "No Google posts yet",
+     "fix": "Post one offer or job photo every week"
+    },
+    {
+     "key": "gbp_description",
+     "area": "gbp",
+     "label": "Business description filled in",
+     "passed": true,
+     "weight": 4,
+     "evidence": "Description is filled in",
+     "fix": "Write a 600-character description with services and areas"
+    },
+    {
+     "key": "gbp_services",
+     "area": "gbp",
+     "label": "Services listed",
+     "passed": true,
+     "weight": 3,
+     "evidence": "Services are listed",
+     "fix": "List every service with a short description"
+    },
+    {
+     "key": "site_ssl",
+     "area": "site",
+     "label": "Site loads over HTTPS",
+     "passed": true,
+     "weight": 6,
+     "evidence": "HTTPS works",
+     "fix": "Install an SSL certificate and redirect HTTP to HTTPS"
+    },
+    {
+     "key": "site_title",
+     "area": "site",
+     "label": "Home page title names the trade and city",
+     "passed": true,
+     "weight": 8,
+     "evidence": "Home page title is \"Roofer in Tulsa, OK | Ridgeback Roofing Co.\"",
+     "fix": "Use a title like \"Roofing contractor in Tulsa, OK | Ridgeback Roofing Co.\""
+    },
+    {
+     "key": "site_meta",
+     "area": "site",
+     "label": "Meta description present",
+     "passed": false,
+     "weight": 5,
+     "evidence": "Home page has no meta description",
+     "fix": "Write a 150-character description with the city and a call to action"
+    },
+    {
+     "key": "site_h1",
+     "area": "site",
+     "label": "Main heading (H1) present",
+     "passed": true,
+     "weight": 4,
+     "evidence": "H1 is \"Tulsa's trusted roofer\"",
+     "fix": "Add one H1 that names the service and the city"
+    },
+    {
+     "key": "site_schema",
+     "area": "site",
+     "label": "LocalBusiness schema",
+     "passed": false,
+     "weight": 8,
+     "evidence": "No LocalBusiness schema on the home page",
+     "fix": "Add LocalBusiness JSON-LD with name, address, phone and hours"
+    },
+    {
+     "key": "site_nap",
+     "area": "site",
+     "label": "Name, address and phone match Google",
+     "passed": true,
+     "weight": 8,
+     "evidence": "Name, address and phone match the Google profile",
+     "fix": "Use the same name, address and phone everywhere"
+    },
+    {
+     "key": "site_speed",
+     "area": "site",
+     "label": "Mobile page loads in 2.5 s or less",
+     "passed": true,
+     "weight": 6,
+     "evidence": "Main content takes 1.4 s to load on mobile",
+     "fix": "Compress images and defer scripts that block the page"
+    },
+    {
+     "key": "site_call",
+     "area": "site",
+     "label": "Tap-to-call button on mobile",
+     "passed": false,
+     "weight": 5,
+     "evidence": "No tap-to-call button on mobile",
+     "fix": "Add a sticky tap-to-call button for mobile visitors"
+    }
+   ],
+   "rank": {
+    "health": 54,
+    "gbp": 22,
+    "site": 32,
+    "opportunity": 46,
+    "tier": "hot"
+   },
+   "gaps": [
+    "gbp_reviews",
+    "gbp_replies",
+    "site_schema"
+   ],
+   "status": "pending",
+   "audited_at": "2026-12-15T11:00:00+00:00",
+   "draft": {
+    "id": "d-p02",
+    "prospect_id": "p02",
+    "status": "pending",
+    "created_at": "2026-12-15T11:00:00+00:00",
+    "subject": "Marcus, 3 quick fixes for Ridgeback Roofing Co. on Google",
+    "body": "Hi Marcus,\n\nI looked at Ridgeback Roofing Co.'s Google listing and website this morning. 3 things stood out:\n\n1. 41 reviews, while the top 3 nearby average 203. Ask every finished job for a review with a short link.\n2. The owner replied to 3% of reviews. Reply to every review within 2 days.\n3. No LocalBusiness schema on the home page. Add LocalBusiness JSON-LD with name, address, phone and hours.\n\nEach one is a quick fix, and together they help you show up when people near Tulsa search for a roofer.\n\nWant the full one-page audit? It's free, no call needed.\n\nSam Rivera\nStreetlevel Local (demo agency)\n\nReply \"no thanks\" and I won't email again.",
+    "writer": "template",
+    "evidence_keys": [
+     "gbp_reviews",
+     "gbp_replies",
+     "site_schema"
+    ]
+   }
+  },
+  "p03": {
+   "id": "p03",
+   "name": "Northpaw HVAC",
+   "trade": "hvac",
+   "city": "Omaha",
+   "state": "NE",
+   "tz_offset": -6,
+   "phone": "(402) 555-0103",
+   "website": "https://northpawhvac.example",
+   "gbp": {
+    "primary_category": "HVAC contractor",
+    "hours_set": true,
+    "photos": 22,
+    "reviews": 212,
+    "rating": 4.5,
+    "review_response_rate": 0.86,
+    "last_post_days": 161,
+    "description": true,
+    "services_listed": true
+   },
+   "site": {
+    "ssl": true,
+    "title": "HVAC in Omaha, NE | Northpaw HVAC",
+    "meta_description": "Northpaw HVAC serves Omaha and nearby areas. Call for same-week service.",
+    "h1": "Omaha's trusted HVAC",
+    "localbusiness_schema": false,
+    "nap_matches_gbp": true,
+    "mobile_lcp_s": 2.1,
+    "click_to_call": true
+   },
+   "competitors": [
+    {
+     "name": "Prairie HVAC Pros",
+     "rating": 4.7,
+     "reviews": 207
+    },
+    {
+     "name": "Cityline HVAC Co.",
+     "rating": 4.9,
+     "reviews": 122
+    },
+    {
+     "name": "Cityline HVAC Group",
+     "rating": 4.7,
+     "reviews": 252
+    }
+   ],
+   "owner": {
+    "first_name": "Priya",
+    "email": "priya@northpawhvac.example",
+    "email_status": "verified"
+   },
+   "is_chain": false,
+   "opted_out": false,
+   "history": null,
+   "findings": [
+    {
+     "key": "gbp_category",
+     "area": "gbp",
+     "label": "Primary category matches the trade",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Primary category is \"HVAC contractor\"",
+     "fix": "Set the primary category to \"HVAC contractor\""
+    },
+    {
+     "key": "gbp_hours",
+     "area": "gbp",
+     "label": "Opening hours are set",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Opening hours are set",
+     "fix": "Add opening hours, including holiday hours"
+    },
+    {
+     "key": "gbp_photos",
+     "area": "gbp",
+     "label": "At least 10 real photos",
+     "passed": true,
+     "weight": 5,
+     "evidence": "22 photos on the profile",
+     "fix": "Add photos of the team, vans and finished jobs"
+    },
+    {
+     "key": "gbp_reviews",
+     "area": "gbp",
+     "label": "Review count close to the map-pack leaders",
+     "passed": true,
+     "weight": 10,
+     "evidence": "212 reviews, while the top 3 nearby average 194",
+     "fix": "Ask every finished job for a review with a short link"
+    },
+    {
+     "key": "gbp_rating",
+     "area": "gbp",
+     "label": "Rating of 4.3 or higher",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Rating is 4.5",
+     "fix": "Reply to low reviews and fix the cause"
+    },
+    {
+     "key": "gbp_replies",
+     "area": "gbp",
+     "label": "Owner replies to most reviews",
+     "passed": true,
+     "weight": 8,
+     "evidence": "The owner replied to 86% of reviews",
+     "fix": "Reply to every review within 2 days"
+    },
+    {
+     "key": "gbp_posts",
+     "area": "gbp",
+     "label": "Google post in the last 30 days",
+     "passed": false,
+     "weight": 5,
+     "evidence": "Last Google post was 161 days ago",
+     "fix": "Post one offer or job photo every week"
+    },
+    {
+     "key": "gbp_description",
+     "area": "gbp",
+     "label": "Business description filled in",
+     "passed": true,
+     "weight": 4,
+     "evidence": "Description is filled in",
+     "fix": "Write a 600-character description with services and areas"
+    },
+    {
+     "key": "gbp_services",
+     "area": "gbp",
+     "label": "Services listed",
+     "passed": true,
+     "weight": 3,
+     "evidence": "Services are listed",
+     "fix": "List every service with a short description"
+    },
+    {
+     "key": "site_ssl",
+     "area": "site",
+     "label": "Site loads over HTTPS",
+     "passed": true,
+     "weight": 6,
+     "evidence": "HTTPS works",
+     "fix": "Install an SSL certificate and redirect HTTP to HTTPS"
+    },
+    {
+     "key": "site_title",
+     "area": "site",
+     "label": "Home page title names the trade and city",
+     "passed": true,
+     "weight": 8,
+     "evidence": "Home page title is \"HVAC in Omaha, NE | Northpaw HVAC\"",
+     "fix": "Use a title like \"HVAC contractor in Omaha, NE | Northpaw HVAC\""
+    },
+    {
+     "key": "site_meta",
+     "area": "site",
+     "label": "Meta description present",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Meta description is set",
+     "fix": "Write a 150-character description with the city and a call to action"
+    },
+    {
+     "key": "site_h1",
+     "area": "site",
+     "label": "Main heading (H1) present",
+     "passed": true,
+     "weight": 4,
+     "evidence": "H1 is \"Omaha's trusted HVAC\"",
+     "fix": "Add one H1 that names the service and the city"
+    },
+    {
+     "key": "site_schema",
+     "area": "site",
+     "label": "LocalBusiness schema",
+     "passed": false,
+     "weight": 8,
+     "evidence": "No LocalBusiness schema on the home page",
+     "fix": "Add LocalBusiness JSON-LD with name, address, phone and hours"
+    },
+    {
+     "key": "site_nap",
+     "area": "site",
+     "label": "Name, address and phone match Google",
+     "passed": true,
+     "weight": 8,
+     "evidence": "Name, address and phone match the Google profile",
+     "fix": "Use the same name, address and phone everywhere"
+    },
+    {
+     "key": "site_speed",
+     "area": "site",
+     "label": "Mobile page loads in 2.5 s or less",
+     "passed": true,
+     "weight": 6,
+     "evidence": "Main content takes 2.1 s to load on mobile",
+     "fix": "Compress images and defer scripts that block the page"
+    },
+    {
+     "key": "site_call",
+     "area": "site",
+     "label": "Tap-to-call button on mobile",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Tap-to-call works",
+     "fix": "Add a sticky tap-to-call button for mobile visitors"
+    }
+   ],
+   "rank": {
+    "health": 87,
+    "gbp": 45,
+    "site": 42,
+    "opportunity": 13,
+    "tier": "cool"
+   },
+   "gaps": [
+    "site_schema",
+    "gbp_posts"
+   ],
+   "status": "audited",
+   "audited_at": "2026-12-15T11:00:00+00:00",
+   "blocked": "Site and profile are already in good shape",
+   "draft": null
+  },
+  "p04": {
+   "id": "p04",
+   "name": "Bright Arbor Dental",
+   "trade": "dentist",
+   "city": "Raleigh",
+   "state": "NC",
+   "tz_offset": -5,
+   "phone": "(919) 555-0104",
+   "website": "https://brightarbordental.example",
+   "gbp": {
+    "primary_category": "Medical clinic",
+    "hours_set": true,
+    "photos": 21,
+    "reviews": 132,
+    "rating": 4.8,
+    "review_response_rate": 0.25,
+    "last_post_days": 5,
+    "description": false,
+    "services_listed": true
+   },
+   "site": {
+    "ssl": true,
+    "title": "Dentist in Raleigh, NC | Bright Arbor Dental",
+    "meta_description": "Bright Arbor Dental serves Raleigh and nearby areas. Call for same-week service.",
+    "h1": "Raleigh's trusted dentist",
+    "localbusiness_schema": true,
+    "nap_matches_gbp": false,
+    "mobile_lcp_s": 4.1,
+    "click_to_call": true
+   },
+   "competitors": [
+    {
+     "name": "Fairway Dentist Pros",
+     "rating": 4.8,
+     "reviews": 192
+    },
+    {
+     "name": "Liberty Dentist Co.",
+     "rating": 4.6,
+     "reviews": 216
+    },
+    {
+     "name": "Evergreen Dentist Group",
+     "rating": 4.5,
+     "reviews": 157
+    }
+   ],
+   "owner": {
+    "first_name": "Elena",
+    "email": "elena@brightarbordental.example",
+    "email_status": "verified"
+   },
+   "is_chain": false,
+   "opted_out": false,
+   "history": null,
+   "findings": [
+    {
+     "key": "gbp_category",
+     "area": "gbp",
+     "label": "Primary category matches the trade",
+     "passed": false,
+     "weight": 5,
+     "evidence": "Primary category is \"Medical clinic\"",
+     "fix": "Set the primary category to \"Dentist\""
+    },
+    {
+     "key": "gbp_hours",
+     "area": "gbp",
+     "label": "Opening hours are set",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Opening hours are set",
+     "fix": "Add opening hours, including holiday hours"
+    },
+    {
+     "key": "gbp_photos",
+     "area": "gbp",
+     "label": "At least 10 real photos",
+     "passed": true,
+     "weight": 5,
+     "evidence": "21 photos on the profile",
+     "fix": "Add photos of the team, vans and finished jobs"
+    },
+    {
+     "key": "gbp_reviews",
+     "area": "gbp",
+     "label": "Review count close to the map-pack leaders",
+     "passed": true,
+     "weight": 10,
+     "evidence": "132 reviews, while the top 3 nearby average 188",
+     "fix": "Ask every finished job for a review with a short link"
+    },
+    {
+     "key": "gbp_rating",
+     "area": "gbp",
+     "label": "Rating of 4.3 or higher",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Rating is 4.8",
+     "fix": "Reply to low reviews and fix the cause"
+    },
+    {
+     "key": "gbp_replies",
+     "area": "gbp",
+     "label": "Owner replies to most reviews",
+     "passed": false,
+     "weight": 8,
+     "evidence": "The owner replied to 25% of reviews",
+     "fix": "Reply to every review within 2 days"
+    },
+    {
+     "key": "gbp_posts",
+     "area": "gbp",
+     "label": "Google post in the last 30 days",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Last Google post was 5 days ago",
+     "fix": "Post one offer or job photo every week"
+    },
+    {
+     "key": "gbp_description",
+     "area": "gbp",
+     "label": "Business description filled in",
+     "passed": false,
+     "weight": 4,
+     "evidence": "Business description is empty",
+     "fix": "Write a 600-character description with services and areas"
+    },
+    {
+     "key": "gbp_services",
+     "area": "gbp",
+     "label": "Services listed",
+     "passed": true,
+     "weight": 3,
+     "evidence": "Services are listed",
+     "fix": "List every service with a short description"
+    },
+    {
+     "key": "site_ssl",
+     "area": "site",
+     "label": "Site loads over HTTPS",
+     "passed": true,
+     "weight": 6,
+     "evidence": "HTTPS works",
+     "fix": "Install an SSL certificate and redirect HTTP to HTTPS"
+    },
+    {
+     "key": "site_title",
+     "area": "site",
+     "label": "Home page title names the trade and city",
+     "passed": true,
+     "weight": 8,
+     "evidence": "Home page title is \"Dentist in Raleigh, NC | Bright Arbor Dental\"",
+     "fix": "Use a title like \"Dentist in Raleigh, NC | Bright Arbor Dental\""
+    },
+    {
+     "key": "site_meta",
+     "area": "site",
+     "label": "Meta description present",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Meta description is set",
+     "fix": "Write a 150-character description with the city and a call to action"
+    },
+    {
+     "key": "site_h1",
+     "area": "site",
+     "label": "Main heading (H1) present",
+     "passed": true,
+     "weight": 4,
+     "evidence": "H1 is \"Raleigh's trusted dentist\"",
+     "fix": "Add one H1 that names the service and the city"
+    },
+    {
+     "key": "site_schema",
+     "area": "site",
+     "label": "LocalBusiness schema",
+     "passed": true,
+     "weight": 8,
+     "evidence": "LocalBusiness schema found",
+     "fix": "Add LocalBusiness JSON-LD with name, address, phone and hours"
+    },
+    {
+     "key": "site_nap",
+     "area": "site",
+     "label": "Name, address and phone match Google",
+     "passed": false,
+     "weight": 8,
+     "evidence": "The phone number on the site differs from the Google profile",
+     "fix": "Use the same name, address and phone everywhere"
+    },
+    {
+     "key": "site_speed",
+     "area": "site",
+     "label": "Mobile page loads in 2.5 s or less",
+     "passed": false,
+     "weight": 6,
+     "evidence": "Main content takes 4.1 s to load on mobile",
+     "fix": "Compress images and defer scripts that block the page"
+    },
+    {
+     "key": "site_call",
+     "area": "site",
+     "label": "Tap-to-call button on mobile",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Tap-to-call works",
+     "fix": "Add a sticky tap-to-call button for mobile visitors"
+    }
+   ],
+   "rank": {
+    "health": 69,
+    "gbp": 33,
+    "site": 36,
+    "opportunity": 31,
+    "tier": "warm"
+   },
+   "gaps": [
+    "gbp_replies",
+    "site_nap",
+    "site_speed"
+   ],
+   "status": "pending",
+   "audited_at": "2026-12-15T11:00:00+00:00",
+   "draft": {
+    "id": "d-p04",
+    "prospect_id": "p04",
+    "status": "pending",
+    "created_at": "2026-12-15T11:00:00+00:00",
+    "subject": "Elena, 3 quick fixes for Bright Arbor Dental on Google",
+    "body": "Hi Elena,\n\nI looked at Bright Arbor Dental's Google listing and website this morning. 3 things stood out:\n\n1. The owner replied to 25% of reviews. Reply to every review within 2 days.\n2. The phone number on the site differs from the Google profile. Use the same name, address and phone everywhere.\n3. Main content takes 4.1 s to load on mobile. Compress images and defer scripts that block the page.\n\nEach one is a quick fix, and together they help you show up when people near Raleigh search for a dentist.\n\nWant the full one-page audit? It's free, no call needed.\n\nSam Rivera\nStreetlevel Local (demo agency)\n\nReply \"no thanks\" and I won't email again.",
+    "writer": "template",
+    "evidence_keys": [
+     "gbp_replies",
+     "site_nap",
+     "site_speed"
+    ]
+   }
+  },
+  "p05": {
+   "id": "p05",
+   "name": "Copperline Electric",
+   "trade": "electrician",
+   "city": "Spokane",
+   "state": "WA",
+   "tz_offset": -8,
+   "phone": "(509) 555-0105",
+   "website": "https://copperlineelectric.example",
+   "gbp": {
+    "primary_category": "Electrician",
+    "hours_set": false,
+    "photos": 4,
+    "reviews": 9,
+    "rating": 4.0,
+    "review_response_rate": 0.09,
+    "last_post_days": 79,
+    "description": true,
+    "services_listed": true
+   },
+   "site": {
+    "ssl": false,
+    "title": "Home | Copperline Electric",
+    "meta_description": "Copperline Electric serves Spokane and nearby areas. Call for same-week service.",
+    "h1": null,
+    "localbusiness_schema": false,
+    "nap_matches_gbp": true,
+    "mobile_lcp_s": 2.0,
+    "click_to_call": false
+   },
+   "competitors": [
+    {
+     "name": "Redline Electrician Pros",
+     "rating": 4.7,
+     "reviews": 238
+    },
+    {
+     "name": "Beacon Electrician Co.",
+     "rating": 4.7,
+     "reviews": 162
+    },
+    {
+     "name": "Trueline Electrician Group",
+     "rating": 4.7,
+     "reviews": 122
+    }
+   ],
+   "owner": {
+    "first_name": "Tom",
+    "email": "tom@copperlineelectric.example",
+    "email_status": "verified"
+   },
+   "is_chain": false,
+   "opted_out": false,
+   "history": null,
+   "findings": [
+    {
+     "key": "gbp_category",
+     "area": "gbp",
+     "label": "Primary category matches the trade",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Primary category is \"Electrician\"",
+     "fix": "Set the primary category to \"Electrician\""
+    },
+    {
+     "key": "gbp_hours",
+     "area": "gbp",
+     "label": "Opening hours are set",
+     "passed": false,
+     "weight": 5,
+     "evidence": "No opening hours on the profile",
+     "fix": "Add opening hours, including holiday hours"
+    },
+    {
+     "key": "gbp_photos",
+     "area": "gbp",
+     "label": "At least 10 real photos",
+     "passed": false,
+     "weight": 5,
+     "evidence": "4 photos on the profile",
+     "fix": "Add photos of the team, vans and finished jobs"
+    },
+    {
+     "key": "gbp_reviews",
+     "area": "gbp",
+     "label": "Review count close to the map-pack leaders",
+     "passed": false,
+     "weight": 10,
+     "evidence": "9 reviews, while the top 3 nearby average 174",
+     "fix": "Ask every finished job for a review with a short link"
+    },
+    {
+     "key": "gbp_rating",
+     "area": "gbp",
+     "label": "Rating of 4.3 or higher",
+     "passed": false,
+     "weight": 5,
+     "evidence": "Rating is 4.0",
+     "fix": "Reply to low reviews and fix the cause"
+    },
+    {
+     "key": "gbp_replies",
+     "area": "gbp",
+     "label": "Owner replies to most reviews",
+     "passed": false,
+     "weight": 8,
+     "evidence": "The owner replied to 9% of reviews",
+     "fix": "Reply to every review within 2 days"
+    },
+    {
+     "key": "gbp_posts",
+     "area": "gbp",
+     "label": "Google post in the last 30 days",
+     "passed": false,
+     "weight": 5,
+     "evidence": "Last Google post was 79 days ago",
+     "fix": "Post one offer or job photo every week"
+    },
+    {
+     "key": "gbp_description",
+     "area": "gbp",
+     "label": "Business description filled in",
+     "passed": true,
+     "weight": 4,
+     "evidence": "Description is filled in",
+     "fix": "Write a 600-character description with services and areas"
+    },
+    {
+     "key": "gbp_services",
+     "area": "gbp",
+     "label": "Services listed",
+     "passed": true,
+     "weight": 3,
+     "evidence": "Services are listed",
+     "fix": "List every service with a short description"
+    },
+    {
+     "key": "site_ssl",
+     "area": "site",
+     "label": "Site loads over HTTPS",
+     "passed": false,
+     "weight": 6,
+     "evidence": "The site loads without HTTPS",
+     "fix": "Install an SSL certificate and redirect HTTP to HTTPS"
+    },
+    {
+     "key": "site_title",
+     "area": "site",
+     "label": "Home page title names the trade and city",
+     "passed": false,
+     "weight": 8,
+     "evidence": "Home page title is \"Home | Copperline Electric\"",
+     "fix": "Use a title like \"Electrician in Spokane, WA | Copperline Electric\""
+    },
+    {
+     "key": "site_meta",
+     "area": "site",
+     "label": "Meta description present",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Meta description is set",
+     "fix": "Write a 150-character description with the city and a call to action"
+    },
+    {
+     "key": "site_h1",
+     "area": "site",
+     "label": "Main heading (H1) present",
+     "passed": false,
+     "weight": 4,
+     "evidence": "Home page has no H1 heading",
+     "fix": "Add one H1 that names the service and the city"
+    },
+    {
+     "key": "site_schema",
+     "area": "site",
+     "label": "LocalBusiness schema",
+     "passed": false,
+     "weight": 8,
+     "evidence": "No LocalBusiness schema on the home page",
+     "fix": "Add LocalBusiness JSON-LD with name, address, phone and hours"
+    },
+    {
+     "key": "site_nap",
+     "area": "site",
+     "label": "Name, address and phone match Google",
+     "passed": true,
+     "weight": 8,
+     "evidence": "Name, address and phone match the Google profile",
+     "fix": "Use the same name, address and phone everywhere"
+    },
+    {
+     "key": "site_speed",
+     "area": "site",
+     "label": "Mobile page loads in 2.5 s or less",
+     "passed": true,
+     "weight": 6,
+     "evidence": "Main content takes 2.0 s to load on mobile",
+     "fix": "Compress images and defer scripts that block the page"
+    },
+    {
+     "key": "site_call",
+     "area": "site",
+     "label": "Tap-to-call button on mobile",
+     "passed": false,
+     "weight": 5,
+     "evidence": "No tap-to-call button on mobile",
+     "fix": "Add a sticky tap-to-call button for mobile visitors"
+    }
+   ],
+   "rank": {
+    "health": 31,
+    "gbp": 12,
+    "site": 19,
+    "opportunity": 69,
+    "tier": "hot"
+   },
+   "gaps": [
+    "gbp_reviews",
+    "gbp_replies",
+    "site_schema"
+   ],
+   "status": "pending",
+   "audited_at": "2026-12-15T11:00:00+00:00",
+   "draft": {
+    "id": "d-p05",
+    "prospect_id": "p05",
+    "status": "pending",
+    "created_at": "2026-12-15T11:00:00+00:00",
+    "subject": "Tom, 3 quick fixes for Copperline Electric on Google",
+    "body": "Hi Tom,\n\nI looked at Copperline Electric's Google listing and website this morning. 3 things stood out:\n\n1. 9 reviews, while the top 3 nearby average 174. Ask every finished job for a review with a short link.\n2. The owner replied to 9% of reviews. Reply to every review within 2 days.\n3. No LocalBusiness schema on the home page. Add LocalBusiness JSON-LD with name, address, phone and hours.\n\nEach one is a quick fix, and together they help you show up when people near Spokane search for a electrician.\n\nWant the full one-page audit? It's free, no call needed.\n\nSam Rivera\nStreetlevel Local (demo agency)\n\nReply \"no thanks\" and I won't email again.",
+    "writer": "template",
+    "evidence_keys": [
+     "gbp_reviews",
+     "gbp_replies",
+     "site_schema"
+    ]
+   }
+  },
+  "p06": {
+   "id": "p06",
+   "name": "Fernbrook Landscapes",
+   "trade": "landscaper",
+   "city": "Knoxville",
+   "state": "TN",
+   "tz_offset": -5,
+   "phone": "(865) 555-0106",
+   "website": "https://fernbrooklandscapes.example",
+   "gbp": {
+    "primary_category": "Landscaper",
+    "hours_set": true,
+    "photos": 48,
+    "reviews": 120,
+    "rating": 4.9,
+    "review_response_rate": 0.71,
+    "last_post_days": null,
+    "description": true,
+    "services_listed": false
+   },
+   "site": {
+    "ssl": true,
+    "title": "Landscaper in Knoxville, TN | Fernbrook Landscapes",
+    "meta_description": "Fernbrook Landscapes serves Knoxville and nearby areas. Call for same-week service.",
+    "h1": "Knoxville's trusted landscaper",
+    "localbusiness_schema": false,
+    "nap_matches_gbp": true,
+    "mobile_lcp_s": 5.8,
+    "click_to_call": true
+   },
+   "competitors": [
+    {
+     "name": "Liberty Landscaper Pros",
+     "rating": 4.7,
+     "reviews": 143
+    },
+    {
+     "name": "Redline Landscaper Co.",
+     "rating": 4.7,
+     "reviews": 137
+    },
+    {
+     "name": "Redline Landscaper Group",
+     "rating": 4.6,
+     "reviews": 240
+    }
+   ],
+   "owner": {
+    "first_name": "Grace",
+    "email": "grace@fernbrooklandscapes.example",
+    "email_status": "risky"
+   },
+   "is_chain": false,
+   "opted_out": false,
+   "history": null,
+   "findings": [
+    {
+     "key": "gbp_category",
+     "area": "gbp",
+     "label": "Primary category matches the trade",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Primary category is \"Landscaper\"",
+     "fix": "Set the primary category to \"Landscaper\""
+    },
+    {
+     "key": "gbp_hours",
+     "area": "gbp",
+     "label": "Opening hours are set",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Opening hours are set",
+     "fix": "Add opening hours, including holiday hours"
+    },
+    {
+     "key": "gbp_photos",
+     "area": "gbp",
+     "label": "At least 10 real photos",
+     "passed": true,
+     "weight": 5,
+     "evidence": "48 photos on the profile",
+     "fix": "Add photos of the team, vans and finished jobs"
+    },
+    {
+     "key": "gbp_reviews",
+     "area": "gbp",
+     "label": "Review count close to the map-pack leaders",
+     "passed": true,
+     "weight": 10,
+     "evidence": "120 reviews, while the top 3 nearby average 173",
+     "fix": "Ask every finished job for a review with a short link"
+    },
+    {
+     "key": "gbp_rating",
+     "area": "gbp",
+     "label": "Rating of 4.3 or higher",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Rating is 4.9",
+     "fix": "Reply to low reviews and fix the cause"
+    },
+    {
+     "key": "gbp_replies",
+     "area": "gbp",
+     "label": "Owner replies to most reviews",
+     "passed": true,
+     "weight": 8,
+     "evidence": "The owner replied to 71% of reviews",
+     "fix": "Reply to every review within 2 days"
+    },
+    {
+     "key": "gbp_posts",
+     "area": "gbp",
+     "label": "Google post in the last 30 days",
+     "passed": false,
+     "weight": 5,
+     "evidence": "No Google posts yet",
+     "fix": "Post one offer or job photo every week"
+    },
+    {
+     "key": "gbp_description",
+     "area": "gbp",
+     "label": "Business description filled in",
+     "passed": true,
+     "weight": 4,
+     "evidence": "Description is filled in",
+     "fix": "Write a 600-character description with services and areas"
+    },
+    {
+     "key": "gbp_services",
+     "area": "gbp",
+     "label": "Services listed",
+     "passed": false,
+     "weight": 3,
+     "evidence": "No services listed on the profile",
+     "fix": "List every service with a short description"
+    },
+    {
+     "key": "site_ssl",
+     "area": "site",
+     "label": "Site loads over HTTPS",
+     "passed": true,
+     "weight": 6,
+     "evidence": "HTTPS works",
+     "fix": "Install an SSL certificate and redirect HTTP to HTTPS"
+    },
+    {
+     "key": "site_title",
+     "area": "site",
+     "label": "Home page title names the trade and city",
+     "passed": true,
+     "weight": 8,
+     "evidence": "Home page title is \"Landscaper in Knoxville, TN | Fernbrook Landscapes\"",
+     "fix": "Use a title like \"Landscaper in Knoxville, TN | Fernbrook Landscapes\""
+    },
+    {
+     "key": "site_meta",
+     "area": "site",
+     "label": "Meta description present",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Meta description is set",
+     "fix": "Write a 150-character description with the city and a call to action"
+    },
+    {
+     "key": "site_h1",
+     "area": "site",
+     "label": "Main heading (H1) present",
+     "passed": true,
+     "weight": 4,
+     "evidence": "H1 is \"Knoxville's trusted landscaper\"",
+     "fix": "Add one H1 that names the service and the city"
+    },
+    {
+     "key": "site_schema",
+     "area": "site",
+     "label": "LocalBusiness schema",
+     "passed": false,
+     "weight": 8,
+     "evidence": "No LocalBusiness schema on the home page",
+     "fix": "Add LocalBusiness JSON-LD with name, address, phone and hours"
+    },
+    {
+     "key": "site_nap",
+     "area": "site",
+     "label": "Name, address and phone match Google",
+     "passed": true,
+     "weight": 8,
+     "evidence": "Name, address and phone match the Google profile",
+     "fix": "Use the same name, address and phone everywhere"
+    },
+    {
+     "key": "site_speed",
+     "area": "site",
+     "label": "Mobile page loads in 2.5 s or less",
+     "passed": false,
+     "weight": 6,
+     "evidence": "Main content takes 5.8 s to load on mobile",
+     "fix": "Compress images and defer scripts that block the page"
+    },
+    {
+     "key": "site_call",
+     "area": "site",
+     "label": "Tap-to-call button on mobile",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Tap-to-call works",
+     "fix": "Add a sticky tap-to-call button for mobile visitors"
+    }
+   ],
+   "rank": {
+    "health": 78,
+    "gbp": 42,
+    "site": 36,
+    "opportunity": 22,
+    "tier": "cool"
+   },
+   "gaps": [
+    "site_schema",
+    "site_speed",
+    "gbp_posts"
+   ],
+   "status": "audited",
+   "audited_at": "2026-12-15T11:00:00+00:00",
+   "blocked": "Email check says risky, not verified",
+   "draft": null
+  },
+  "p07": {
+   "id": "p07",
+   "name": "Gearhouse Auto Repair",
+   "trade": "auto repair",
+   "city": "Fort Worth",
+   "state": "TX",
+   "tz_offset": -6,
+   "phone": "(817) 555-0107",
+   "website": "https://gearhouseautorepair.example",
+   "gbp": {
+    "primary_category": "Auto repair shop",
+    "hours_set": true,
+    "photos": 36,
+    "reviews": 118,
+    "rating": 4.5,
+    "review_response_rate": 0.22,
+    "last_post_days": 16,
+    "description": true,
+    "services_listed": true
+   },
+   "site": {
+    "ssl": true,
+    "title": "Home | Gearhouse Auto Repair",
+    "meta_description": "Gearhouse Auto Repair serves Fort Worth and nearby areas. Call for same-week service.",
+    "h1": "Fort Worth's trusted auto repair",
+    "localbusiness_schema": false,
+    "nap_matches_gbp": false,
+    "mobile_lcp_s": 1.6,
+    "click_to_call": true
+   },
+   "competitors": [
+    {
+     "name": "Ironwood Auto Pros",
+     "rating": 4.6,
+     "reviews": 95
+    },
+    {
+     "name": "Silverleaf Auto Co.",
+     "rating": 4.8,
+     "reviews": 173
+    },
+    {
+     "name": "Keystone Auto Group",
+     "rating": 4.6,
+     "reviews": 178
+    }
+   ],
+   "owner": {
+    "first_name": "Luis",
+    "email": "luis@gearhouseautorepair.example",
+    "email_status": "verified"
+   },
+   "is_chain": false,
+   "opted_out": false,
+   "history": null,
+   "findings": [
+    {
+     "key": "gbp_category",
+     "area": "gbp",
+     "label": "Primary category matches the trade",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Primary category is \"Auto repair shop\"",
+     "fix": "Set the primary category to \"Auto repair shop\""
+    },
+    {
+     "key": "gbp_hours",
+     "area": "gbp",
+     "label": "Opening hours are set",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Opening hours are set",
+     "fix": "Add opening hours, including holiday hours"
+    },
+    {
+     "key": "gbp_photos",
+     "area": "gbp",
+     "label": "At least 10 real photos",
+     "passed": true,
+     "weight": 5,
+     "evidence": "36 photos on the profile",
+     "fix": "Add photos of the team, vans and finished jobs"
+    },
+    {
+     "key": "gbp_reviews",
+     "area": "gbp",
+     "label": "Review count close to the map-pack leaders",
+     "passed": true,
+     "weight": 10,
+     "evidence": "118 reviews, while the top 3 nearby average 149",
+     "fix": "Ask every finished job for a review with a short link"
+    },
+    {
+     "key": "gbp_rating",
+     "area": "gbp",
+     "label": "Rating of 4.3 or higher",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Rating is 4.5",
+     "fix": "Reply to low reviews and fix the cause"
+    },
+    {
+     "key": "gbp_replies",
+     "area": "gbp",
+     "label": "Owner replies to most reviews",
+     "passed": false,
+     "weight": 8,
+     "evidence": "The owner replied to 22% of reviews",
+     "fix": "Reply to every review within 2 days"
+    },
+    {
+     "key": "gbp_posts",
+     "area": "gbp",
+     "label": "Google post in the last 30 days",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Last Google post was 16 days ago",
+     "fix": "Post one offer or job photo every week"
+    },
+    {
+     "key": "gbp_description",
+     "area": "gbp",
+     "label": "Business description filled in",
+     "passed": true,
+     "weight": 4,
+     "evidence": "Description is filled in",
+     "fix": "Write a 600-character description with services and areas"
+    },
+    {
+     "key": "gbp_services",
+     "area": "gbp",
+     "label": "Services listed",
+     "passed": true,
+     "weight": 3,
+     "evidence": "Services are listed",
+     "fix": "List every service with a short description"
+    },
+    {
+     "key": "site_ssl",
+     "area": "site",
+     "label": "Site loads over HTTPS",
+     "passed": true,
+     "weight": 6,
+     "evidence": "HTTPS works",
+     "fix": "Install an SSL certificate and redirect HTTP to HTTPS"
+    },
+    {
+     "key": "site_title",
+     "area": "site",
+     "label": "Home page title names the trade and city",
+     "passed": false,
+     "weight": 8,
+     "evidence": "Home page title is \"Home | Gearhouse Auto Repair\"",
+     "fix": "Use a title like \"Auto repair shop in Fort Worth, TX | Gearhouse Auto Repair\""
+    },
+    {
+     "key": "site_meta",
+     "area": "site",
+     "label": "Meta description present",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Meta description is set",
+     "fix": "Write a 150-character description with the city and a call to action"
+    },
+    {
+     "key": "site_h1",
+     "area": "site",
+     "label": "Main heading (H1) present",
+     "passed": true,
+     "weight": 4,
+     "evidence": "H1 is \"Fort Worth's trusted auto repair\"",
+     "fix": "Add one H1 that names the service and the city"
+    },
+    {
+     "key": "site_schema",
+     "area": "site",
+     "label": "LocalBusiness schema",
+     "passed": false,
+     "weight": 8,
+     "evidence": "No LocalBusiness schema on the home page",
+     "fix": "Add LocalBusiness JSON-LD with name, address, phone and hours"
+    },
+    {
+     "key": "site_nap",
+     "area": "site",
+     "label": "Name, address and phone match Google",
+     "passed": false,
+     "weight": 8,
+     "evidence": "The phone number on the site differs from the Google profile",
+     "fix": "Use the same name, address and phone everywhere"
+    },
+    {
+     "key": "site_speed",
+     "area": "site",
+     "label": "Mobile page loads in 2.5 s or less",
+     "passed": true,
+     "weight": 6,
+     "evidence": "Main content takes 1.6 s to load on mobile",
+     "fix": "Compress images and defer scripts that block the page"
+    },
+    {
+     "key": "site_call",
+     "area": "site",
+     "label": "Tap-to-call button on mobile",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Tap-to-call works",
+     "fix": "Add a sticky tap-to-call button for mobile visitors"
+    }
+   ],
+   "rank": {
+    "health": 68,
+    "gbp": 42,
+    "site": 26,
+    "opportunity": 32,
+    "tier": "warm"
+   },
+   "gaps": [
+    "gbp_replies",
+    "site_nap",
+    "site_schema"
+   ],
+   "status": "pending",
+   "audited_at": "2026-12-15T11:00:00+00:00",
+   "draft": {
+    "id": "d-p07",
+    "prospect_id": "p07",
+    "status": "pending",
+    "created_at": "2026-12-15T11:00:00+00:00",
+    "subject": "Luis, 3 quick fixes for Gearhouse Auto Repair on Google",
+    "body": "Hi Luis,\n\nI looked at Gearhouse Auto Repair's Google listing and website this morning. 3 things stood out:\n\n1. The owner replied to 22% of reviews. Reply to every review within 2 days.\n2. The phone number on the site differs from the Google profile. Use the same name, address and phone everywhere.\n3. No LocalBusiness schema on the home page. Add LocalBusiness JSON-LD with name, address, phone and hours.\n\nEach one is a quick fix, and together they help you show up when people near Fort Worth search for a mechanic.\n\nWant the full one-page audit? It's free, no call needed.\n\nSam Rivera\nStreetlevel Local (demo agency)\n\nReply \"no thanks\" and I won't email again.",
+    "writer": "template",
+    "evidence_keys": [
+     "gbp_replies",
+     "site_nap",
+     "site_schema"
+    ]
+   }
+  },
+  "p08": {
+   "id": "p08",
+   "name": "Quietnest Pest Control",
+   "trade": "pest control",
+   "city": "Columbus",
+   "state": "OH",
+   "tz_offset": -5,
+   "phone": "(614) 555-0108",
+   "website": "https://quietnestpestcontrol.example",
+   "gbp": {
+    "primary_category": "Pest control service",
+    "hours_set": true,
+    "photos": 4,
+    "reviews": 31,
+    "rating": 4.4,
+    "review_response_rate": 0.9,
+    "last_post_days": null,
+    "description": false,
+    "services_listed": true
+   },
+   "site": {
+    "ssl": true,
+    "title": "Pest Control in Columbus, OH | Quietnest Pest Control",
+    "meta_description": null,
+    "h1": "Columbus's trusted pest control",
+    "localbusiness_schema": false,
+    "nap_matches_gbp": true,
+    "mobile_lcp_s": 1.6,
+    "click_to_call": true
+   },
+   "competitors": [
+    {
+     "name": "Beacon Pest Pros",
+     "rating": 4.7,
+     "reviews": 200
+    },
+    {
+     "name": "Cityline Pest Co.",
+     "rating": 4.9,
+     "reviews": 245
+    },
+    {
+     "name": "Beacon Pest Group",
+     "rating": 4.8,
+     "reviews": 230
+    }
+   ],
+   "owner": {
+    "first_name": "Aaron",
+    "email": "aaron@quietnestpestcontrol.example",
+    "email_status": "verified"
+   },
+   "is_chain": false,
+   "opted_out": false,
+   "history": null,
+   "findings": [
+    {
+     "key": "gbp_category",
+     "area": "gbp",
+     "label": "Primary category matches the trade",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Primary category is \"Pest control service\"",
+     "fix": "Set the primary category to \"Pest control service\""
+    },
+    {
+     "key": "gbp_hours",
+     "area": "gbp",
+     "label": "Opening hours are set",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Opening hours are set",
+     "fix": "Add opening hours, including holiday hours"
+    },
+    {
+     "key": "gbp_photos",
+     "area": "gbp",
+     "label": "At least 10 real photos",
+     "passed": false,
+     "weight": 5,
+     "evidence": "4 photos on the profile",
+     "fix": "Add photos of the team, vans and finished jobs"
+    },
+    {
+     "key": "gbp_reviews",
+     "area": "gbp",
+     "label": "Review count close to the map-pack leaders",
+     "passed": false,
+     "weight": 10,
+     "evidence": "31 reviews, while the top 3 nearby average 225",
+     "fix": "Ask every finished job for a review with a short link"
+    },
+    {
+     "key": "gbp_rating",
+     "area": "gbp",
+     "label": "Rating of 4.3 or higher",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Rating is 4.4",
+     "fix": "Reply to low reviews and fix the cause"
+    },
+    {
+     "key": "gbp_replies",
+     "area": "gbp",
+     "label": "Owner replies to most reviews",
+     "passed": true,
+     "weight": 8,
+     "evidence": "The owner replied to 90% of reviews",
+     "fix": "Reply to every review within 2 days"
+    },
+    {
+     "key": "gbp_posts",
+     "area": "gbp",
+     "label": "Google post in the last 30 days",
+     "passed": false,
+     "weight": 5,
+     "evidence": "No Google posts yet",
+     "fix": "Post one offer or job photo every week"
+    },
+    {
+     "key": "gbp_description",
+     "area": "gbp",
+     "label": "Business description filled in",
+     "passed": false,
+     "weight": 4,
+     "evidence": "Business description is empty",
+     "fix": "Write a 600-character description with services and areas"
+    },
+    {
+     "key": "gbp_services",
+     "area": "gbp",
+     "label": "Services listed",
+     "passed": true,
+     "weight": 3,
+     "evidence": "Services are listed",
+     "fix": "List every service with a short description"
+    },
+    {
+     "key": "site_ssl",
+     "area": "site",
+     "label": "Site loads over HTTPS",
+     "passed": true,
+     "weight": 6,
+     "evidence": "HTTPS works",
+     "fix": "Install an SSL certificate and redirect HTTP to HTTPS"
+    },
+    {
+     "key": "site_title",
+     "area": "site",
+     "label": "Home page title names the trade and city",
+     "passed": true,
+     "weight": 8,
+     "evidence": "Home page title is \"Pest Control in Columbus, OH | Quietnest Pest Control\"",
+     "fix": "Use a title like \"Pest control service in Columbus, OH | Quietnest Pest Control\""
+    },
+    {
+     "key": "site_meta",
+     "area": "site",
+     "label": "Meta description present",
+     "passed": false,
+     "weight": 5,
+     "evidence": "Home page has no meta description",
+     "fix": "Write a 150-character description with the city and a call to action"
+    },
+    {
+     "key": "site_h1",
+     "area": "site",
+     "label": "Main heading (H1) present",
+     "passed": true,
+     "weight": 4,
+     "evidence": "H1 is \"Columbus's trusted pest control\"",
+     "fix": "Add one H1 that names the service and the city"
+    },
+    {
+     "key": "site_schema",
+     "area": "site",
+     "label": "LocalBusiness schema",
+     "passed": false,
+     "weight": 8,
+     "evidence": "No LocalBusiness schema on the home page",
+     "fix": "Add LocalBusiness JSON-LD with name, address, phone and hours"
+    },
+    {
+     "key": "site_nap",
+     "area": "site",
+     "label": "Name, address and phone match Google",
+     "passed": true,
+     "weight": 8,
+     "evidence": "Name, address and phone match the Google profile",
+     "fix": "Use the same name, address and phone everywhere"
+    },
+    {
+     "key": "site_speed",
+     "area": "site",
+     "label": "Mobile page loads in 2.5 s or less",
+     "passed": true,
+     "weight": 6,
+     "evidence": "Main content takes 1.6 s to load on mobile",
+     "fix": "Compress images and defer scripts that block the page"
+    },
+    {
+     "key": "site_call",
+     "area": "site",
+     "label": "Tap-to-call button on mobile",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Tap-to-call works",
+     "fix": "Add a sticky tap-to-call button for mobile visitors"
+    }
+   ],
+   "rank": {
+    "health": 63,
+    "gbp": 26,
+    "site": 37,
+    "opportunity": 37,
+    "tier": "warm"
+   },
+   "gaps": [
+    "gbp_reviews",
+    "site_schema",
+    "gbp_photos"
+   ],
+   "status": "pending",
+   "audited_at": "2026-12-15T11:00:00+00:00",
+   "draft": {
+    "id": "d-p08",
+    "prospect_id": "p08",
+    "status": "pending",
+    "created_at": "2026-12-15T11:00:00+00:00",
+    "subject": "Aaron, 3 quick fixes for Quietnest Pest Control on Google",
+    "body": "Hi Aaron,\n\nI looked at Quietnest Pest Control's Google listing and website this morning. 3 things stood out:\n\n1. 31 reviews, while the top 3 nearby average 225. Ask every finished job for a review with a short link.\n2. No LocalBusiness schema on the home page. Add LocalBusiness JSON-LD with name, address, phone and hours.\n3. 4 photos on the profile. Add photos of the team, vans and finished jobs.\n\nEach one is a quick fix, and together they help you show up when people near Columbus search for a pest control company.\n\nWant the full one-page audit? It's free, no call needed.\n\nSam Rivera\nStreetlevel Local (demo agency)\n\nReply \"no thanks\" and I won't email again.",
+    "writer": "template",
+    "evidence_keys": [
+     "gbp_reviews",
+     "site_schema",
+     "gbp_photos"
+    ]
+   }
+  },
+  "p09": {
+   "id": "p09",
+   "name": "Bluewater Pipe & Drain",
+   "trade": "plumber",
+   "city": "Tacoma",
+   "state": "WA",
+   "tz_offset": -8,
+   "phone": "(253) 555-0109",
+   "website": "https://bluewaterpipeanddrain.example",
+   "gbp": {
+    "primary_category": "Plumber",
+    "hours_set": true,
+    "photos": 33,
+    "reviews": 96,
+    "rating": 4.6,
+    "review_response_rate": 0.07,
+    "last_post_days": 163,
+    "description": true,
+    "services_listed": true
+   },
+   "site": {
+    "ssl": true,
+    "title": "Plumber in Tacoma, WA | Bluewater Pipe & Drain",
+    "meta_description": "Bluewater Pipe & Drain serves Tacoma and nearby areas. Call for same-week service.",
+    "h1": "Tacoma's trusted plumber",
+    "localbusiness_schema": true,
+    "nap_matches_gbp": true,
+    "mobile_lcp_s": 5.1,
+    "click_to_call": true
+   },
+   "competitors": [
+    {
+     "name": "Liberty Plumber Pros",
+     "rating": 4.6,
+     "reviews": 174
+    },
+    {
+     "name": "Beacon Plumber Co.",
+     "rating": 4.6,
+     "reviews": 170
+    },
+    {
+     "name": "Ironwood Plumber Group",
+     "rating": 4.7,
+     "reviews": 118
+    }
+   ],
+   "owner": {
+    "first_name": "Nina",
+    "email": "nina@bluewaterpipeanddrain.example",
+    "email_status": "verified"
+   },
+   "is_chain": false,
+   "opted_out": false,
+   "history": "sent",
+   "findings": [
+    {
+     "key": "gbp_category",
+     "area": "gbp",
+     "label": "Primary category matches the trade",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Primary category is \"Plumber\"",
+     "fix": "Set the primary category to \"Plumber\""
+    },
+    {
+     "key": "gbp_hours",
+     "area": "gbp",
+     "label": "Opening hours are set",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Opening hours are set",
+     "fix": "Add opening hours, including holiday hours"
+    },
+    {
+     "key": "gbp_photos",
+     "area": "gbp",
+     "label": "At least 10 real photos",
+     "passed": true,
+     "weight": 5,
+     "evidence": "33 photos on the profile",
+     "fix": "Add photos of the team, vans and finished jobs"
+    },
+    {
+     "key": "gbp_reviews",
+     "area": "gbp",
+     "label": "Review count close to the map-pack leaders",
+     "passed": true,
+     "weight": 10,
+     "evidence": "96 reviews, while the top 3 nearby average 154",
+     "fix": "Ask every finished job for a review with a short link"
+    },
+    {
+     "key": "gbp_rating",
+     "area": "gbp",
+     "label": "Rating of 4.3 or higher",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Rating is 4.6",
+     "fix": "Reply to low reviews and fix the cause"
+    },
+    {
+     "key": "gbp_replies",
+     "area": "gbp",
+     "label": "Owner replies to most reviews",
+     "passed": false,
+     "weight": 8,
+     "evidence": "The owner replied to 7% of reviews",
+     "fix": "Reply to every review within 2 days"
+    },
+    {
+     "key": "gbp_posts",
+     "area": "gbp",
+     "label": "Google post in the last 30 days",
+     "passed": false,
+     "weight": 5,
+     "evidence": "Last Google post was 163 days ago",
+     "fix": "Post one offer or job photo every week"
+    },
+    {
+     "key": "gbp_description",
+     "area": "gbp",
+     "label": "Business description filled in",
+     "passed": true,
+     "weight": 4,
+     "evidence": "Description is filled in",
+     "fix": "Write a 600-character description with services and areas"
+    },
+    {
+     "key": "gbp_services",
+     "area": "gbp",
+     "label": "Services listed",
+     "passed": true,
+     "weight": 3,
+     "evidence": "Services are listed",
+     "fix": "List every service with a short description"
+    },
+    {
+     "key": "site_ssl",
+     "area": "site",
+     "label": "Site loads over HTTPS",
+     "passed": true,
+     "weight": 6,
+     "evidence": "HTTPS works",
+     "fix": "Install an SSL certificate and redirect HTTP to HTTPS"
+    },
+    {
+     "key": "site_title",
+     "area": "site",
+     "label": "Home page title names the trade and city",
+     "passed": true,
+     "weight": 8,
+     "evidence": "Home page title is \"Plumber in Tacoma, WA | Bluewater Pipe & Drain\"",
+     "fix": "Use a title like \"Plumber in Tacoma, WA | Bluewater Pipe & Drain\""
+    },
+    {
+     "key": "site_meta",
+     "area": "site",
+     "label": "Meta description present",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Meta description is set",
+     "fix": "Write a 150-character description with the city and a call to action"
+    },
+    {
+     "key": "site_h1",
+     "area": "site",
+     "label": "Main heading (H1) present",
+     "passed": true,
+     "weight": 4,
+     "evidence": "H1 is \"Tacoma's trusted plumber\"",
+     "fix": "Add one H1 that names the service and the city"
+    },
+    {
+     "key": "site_schema",
+     "area": "site",
+     "label": "LocalBusiness schema",
+     "passed": true,
+     "weight": 8,
+     "evidence": "LocalBusiness schema found",
+     "fix": "Add LocalBusiness JSON-LD with name, address, phone and hours"
+    },
+    {
+     "key": "site_nap",
+     "area": "site",
+     "label": "Name, address and phone match Google",
+     "passed": true,
+     "weight": 8,
+     "evidence": "Name, address and phone match the Google profile",
+     "fix": "Use the same name, address and phone everywhere"
+    },
+    {
+     "key": "site_speed",
+     "area": "site",
+     "label": "Mobile page loads in 2.5 s or less",
+     "passed": false,
+     "weight": 6,
+     "evidence": "Main content takes 5.1 s to load on mobile",
+     "fix": "Compress images and defer scripts that block the page"
+    },
+    {
+     "key": "site_call",
+     "area": "site",
+     "label": "Tap-to-call button on mobile",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Tap-to-call works",
+     "fix": "Add a sticky tap-to-call button for mobile visitors"
+    }
+   ],
+   "rank": {
+    "health": 81,
+    "gbp": 37,
+    "site": 44,
+    "opportunity": 19,
+    "tier": "cool"
+   },
+   "gaps": [
+    "gbp_replies",
+    "site_speed",
+    "gbp_posts"
+   ],
+   "status": "sent",
+   "audited_at": "2026-12-15T11:00:00+00:00",
+   "draft": null
+  },
+  "p10": {
+   "id": "p10",
+   "name": "Summit Shingle Roofing",
+   "trade": "roofer",
+   "city": "Colorado Springs",
+   "state": "CO",
+   "tz_offset": -7,
+   "phone": "(719) 555-0110",
+   "website": "https://summitshingleroofing.example",
+   "gbp": {
+    "primary_category": "Contractor",
+    "hours_set": true,
+    "photos": 2,
+    "reviews": 18,
+    "rating": 4.0,
+    "review_response_rate": 0.15,
+    "last_post_days": null,
+    "description": true,
+    "services_listed": true
+   },
+   "site": {
+    "ssl": true,
+    "title": "Home | Summit Shingle Roofing",
+    "meta_description": "Summit Shingle Roofing serves Colorado Springs and nearby areas. Call for same-week service.",
+    "h1": "Colorado Springs's trusted roofer",
+    "localbusiness_schema": false,
+    "nap_matches_gbp": true,
+    "mobile_lcp_s": 1.4,
+    "click_to_call": true
+   },
+   "competitors": [
+    {
+     "name": "Prairie Roofing Pros",
+     "rating": 4.6,
+     "reviews": 207
+    },
+    {
+     "name": "Crestview Roofing Co.",
+     "rating": 4.9,
+     "reviews": 152
+    },
+    {
+     "name": "Fairway Roofing Group",
+     "rating": 4.6,
+     "reviews": 192
+    }
+   ],
+   "owner": {
+    "first_name": "Caleb",
+    "email": "caleb@summitshingleroofing.example",
+    "email_status": "verified"
+   },
+   "is_chain": false,
+   "opted_out": false,
+   "history": "replied",
+   "findings": [
+    {
+     "key": "gbp_category",
+     "area": "gbp",
+     "label": "Primary category matches the trade",
+     "passed": false,
+     "weight": 5,
+     "evidence": "Primary category is \"Contractor\"",
+     "fix": "Set the primary category to \"Roofing contractor\""
+    },
+    {
+     "key": "gbp_hours",
+     "area": "gbp",
+     "label": "Opening hours are set",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Opening hours are set",
+     "fix": "Add opening hours, including holiday hours"
+    },
+    {
+     "key": "gbp_photos",
+     "area": "gbp",
+     "label": "At least 10 real photos",
+     "passed": false,
+     "weight": 5,
+     "evidence": "2 photos on the profile",
+     "fix": "Add photos of the team, vans and finished jobs"
+    },
+    {
+     "key": "gbp_reviews",
+     "area": "gbp",
+     "label": "Review count close to the map-pack leaders",
+     "passed": false,
+     "weight": 10,
+     "evidence": "18 reviews, while the top 3 nearby average 184",
+     "fix": "Ask every finished job for a review with a short link"
+    },
+    {
+     "key": "gbp_rating",
+     "area": "gbp",
+     "label": "Rating of 4.3 or higher",
+     "passed": false,
+     "weight": 5,
+     "evidence": "Rating is 4.0",
+     "fix": "Reply to low reviews and fix the cause"
+    },
+    {
+     "key": "gbp_replies",
+     "area": "gbp",
+     "label": "Owner replies to most reviews",
+     "passed": false,
+     "weight": 8,
+     "evidence": "The owner replied to 15% of reviews",
+     "fix": "Reply to every review within 2 days"
+    },
+    {
+     "key": "gbp_posts",
+     "area": "gbp",
+     "label": "Google post in the last 30 days",
+     "passed": false,
+     "weight": 5,
+     "evidence": "No Google posts yet",
+     "fix": "Post one offer or job photo every week"
+    },
+    {
+     "key": "gbp_description",
+     "area": "gbp",
+     "label": "Business description filled in",
+     "passed": true,
+     "weight": 4,
+     "evidence": "Description is filled in",
+     "fix": "Write a 600-character description with services and areas"
+    },
+    {
+     "key": "gbp_services",
+     "area": "gbp",
+     "label": "Services listed",
+     "passed": true,
+     "weight": 3,
+     "evidence": "Services are listed",
+     "fix": "List every service with a short description"
+    },
+    {
+     "key": "site_ssl",
+     "area": "site",
+     "label": "Site loads over HTTPS",
+     "passed": true,
+     "weight": 6,
+     "evidence": "HTTPS works",
+     "fix": "Install an SSL certificate and redirect HTTP to HTTPS"
+    },
+    {
+     "key": "site_title",
+     "area": "site",
+     "label": "Home page title names the trade and city",
+     "passed": false,
+     "weight": 8,
+     "evidence": "Home page title is \"Home | Summit Shingle Roofing\"",
+     "fix": "Use a title like \"Roofing contractor in Colorado Springs, CO | Summit Shingle Roofing\""
+    },
+    {
+     "key": "site_meta",
+     "area": "site",
+     "label": "Meta description present",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Meta description is set",
+     "fix": "Write a 150-character description with the city and a call to action"
+    },
+    {
+     "key": "site_h1",
+     "area": "site",
+     "label": "Main heading (H1) present",
+     "passed": true,
+     "weight": 4,
+     "evidence": "H1 is \"Colorado Springs's trusted roofer\"",
+     "fix": "Add one H1 that names the service and the city"
+    },
+    {
+     "key": "site_schema",
+     "area": "site",
+     "label": "LocalBusiness schema",
+     "passed": false,
+     "weight": 8,
+     "evidence": "No LocalBusiness schema on the home page",
+     "fix": "Add LocalBusiness JSON-LD with name, address, phone and hours"
+    },
+    {
+     "key": "site_nap",
+     "area": "site",
+     "label": "Name, address and phone match Google",
+     "passed": true,
+     "weight": 8,
+     "evidence": "Name, address and phone match the Google profile",
+     "fix": "Use the same name, address and phone everywhere"
+    },
+    {
+     "key": "site_speed",
+     "area": "site",
+     "label": "Mobile page loads in 2.5 s or less",
+     "passed": true,
+     "weight": 6,
+     "evidence": "Main content takes 1.4 s to load on mobile",
+     "fix": "Compress images and defer scripts that block the page"
+    },
+    {
+     "key": "site_call",
+     "area": "site",
+     "label": "Tap-to-call button on mobile",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Tap-to-call works",
+     "fix": "Add a sticky tap-to-call button for mobile visitors"
+    }
+   ],
+   "rank": {
+    "health": 46,
+    "gbp": 12,
+    "site": 34,
+    "opportunity": 54,
+    "tier": "hot"
+   },
+   "gaps": [
+    "gbp_reviews",
+    "gbp_replies",
+    "site_schema"
+   ],
+   "status": "replied",
+   "audited_at": "2026-12-15T11:00:00+00:00",
+   "reply": {
+    "label": "Interested",
+    "snippet": "Yes please send the audit. Can you also look at our reviews?"
+   },
+   "draft": null
+  },
+  "p11": {
+   "id": "p11",
+   "name": "Cinder & Frost Heating",
+   "trade": "hvac",
+   "city": "Reno",
+   "state": "NV",
+   "tz_offset": -8,
+   "phone": "(775) 555-0111",
+   "website": "https://cinderandfrostheating.example",
+   "gbp": {
+    "primary_category": "HVAC contractor",
+    "hours_set": true,
+    "photos": 45,
+    "reviews": 301,
+    "rating": 4.5,
+    "review_response_rate": 0.91,
+    "last_post_days": 128,
+    "description": true,
+    "services_listed": true
+   },
+   "site": {
+    "ssl": true,
+    "title": "HVAC in Reno, NV | Cinder & Frost Heating",
+    "meta_description": null,
+    "h1": "Reno's trusted HVAC",
+    "localbusiness_schema": true,
+    "nap_matches_gbp": true,
+    "mobile_lcp_s": 1.5,
+    "click_to_call": true
+   },
+   "competitors": [
+    {
+     "name": "Evergreen HVAC Pros",
+     "rating": 4.7,
+     "reviews": 188
+    },
+    {
+     "name": "Trueline HVAC Co.",
+     "rating": 4.8,
+     "reviews": 113
+    },
+    {
+     "name": "Ironwood HVAC Group",
+     "rating": 4.7,
+     "reviews": 144
+    }
+   ],
+   "owner": {
+    "first_name": "Rosa",
+    "email": "rosa@cinderandfrostheating.example",
+    "email_status": "verified"
+   },
+   "is_chain": false,
+   "opted_out": false,
+   "history": "client",
+   "findings": [
+    {
+     "key": "gbp_category",
+     "area": "gbp",
+     "label": "Primary category matches the trade",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Primary category is \"HVAC contractor\"",
+     "fix": "Set the primary category to \"HVAC contractor\""
+    },
+    {
+     "key": "gbp_hours",
+     "area": "gbp",
+     "label": "Opening hours are set",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Opening hours are set",
+     "fix": "Add opening hours, including holiday hours"
+    },
+    {
+     "key": "gbp_photos",
+     "area": "gbp",
+     "label": "At least 10 real photos",
+     "passed": true,
+     "weight": 5,
+     "evidence": "45 photos on the profile",
+     "fix": "Add photos of the team, vans and finished jobs"
+    },
+    {
+     "key": "gbp_reviews",
+     "area": "gbp",
+     "label": "Review count close to the map-pack leaders",
+     "passed": true,
+     "weight": 10,
+     "evidence": "301 reviews, while the top 3 nearby average 148",
+     "fix": "Ask every finished job for a review with a short link"
+    },
+    {
+     "key": "gbp_rating",
+     "area": "gbp",
+     "label": "Rating of 4.3 or higher",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Rating is 4.5",
+     "fix": "Reply to low reviews and fix the cause"
+    },
+    {
+     "key": "gbp_replies",
+     "area": "gbp",
+     "label": "Owner replies to most reviews",
+     "passed": true,
+     "weight": 8,
+     "evidence": "The owner replied to 91% of reviews",
+     "fix": "Reply to every review within 2 days"
+    },
+    {
+     "key": "gbp_posts",
+     "area": "gbp",
+     "label": "Google post in the last 30 days",
+     "passed": false,
+     "weight": 5,
+     "evidence": "Last Google post was 128 days ago",
+     "fix": "Post one offer or job photo every week"
+    },
+    {
+     "key": "gbp_description",
+     "area": "gbp",
+     "label": "Business description filled in",
+     "passed": true,
+     "weight": 4,
+     "evidence": "Description is filled in",
+     "fix": "Write a 600-character description with services and areas"
+    },
+    {
+     "key": "gbp_services",
+     "area": "gbp",
+     "label": "Services listed",
+     "passed": true,
+     "weight": 3,
+     "evidence": "Services are listed",
+     "fix": "List every service with a short description"
+    },
+    {
+     "key": "site_ssl",
+     "area": "site",
+     "label": "Site loads over HTTPS",
+     "passed": true,
+     "weight": 6,
+     "evidence": "HTTPS works",
+     "fix": "Install an SSL certificate and redirect HTTP to HTTPS"
+    },
+    {
+     "key": "site_title",
+     "area": "site",
+     "label": "Home page title names the trade and city",
+     "passed": true,
+     "weight": 8,
+     "evidence": "Home page title is \"HVAC in Reno, NV | Cinder & Frost Heating\"",
+     "fix": "Use a title like \"HVAC contractor in Reno, NV | Cinder & Frost Heating\""
+    },
+    {
+     "key": "site_meta",
+     "area": "site",
+     "label": "Meta description present",
+     "passed": false,
+     "weight": 5,
+     "evidence": "Home page has no meta description",
+     "fix": "Write a 150-character description with the city and a call to action"
+    },
+    {
+     "key": "site_h1",
+     "area": "site",
+     "label": "Main heading (H1) present",
+     "passed": true,
+     "weight": 4,
+     "evidence": "H1 is \"Reno's trusted HVAC\"",
+     "fix": "Add one H1 that names the service and the city"
+    },
+    {
+     "key": "site_schema",
+     "area": "site",
+     "label": "LocalBusiness schema",
+     "passed": true,
+     "weight": 8,
+     "evidence": "LocalBusiness schema found",
+     "fix": "Add LocalBusiness JSON-LD with name, address, phone and hours"
+    },
+    {
+     "key": "site_nap",
+     "area": "site",
+     "label": "Name, address and phone match Google",
+     "passed": true,
+     "weight": 8,
+     "evidence": "Name, address and phone match the Google profile",
+     "fix": "Use the same name, address and phone everywhere"
+    },
+    {
+     "key": "site_speed",
+     "area": "site",
+     "label": "Mobile page loads in 2.5 s or less",
+     "passed": true,
+     "weight": 6,
+     "evidence": "Main content takes 1.5 s to load on mobile",
+     "fix": "Compress images and defer scripts that block the page"
+    },
+    {
+     "key": "site_call",
+     "area": "site",
+     "label": "Tap-to-call button on mobile",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Tap-to-call works",
+     "fix": "Add a sticky tap-to-call button for mobile visitors"
+    }
+   ],
+   "rank": {
+    "health": 90,
+    "gbp": 45,
+    "site": 45,
+    "opportunity": 10,
+    "tier": "cool"
+   },
+   "gaps": [
+    "gbp_posts",
+    "site_meta"
+   ],
+   "status": "client",
+   "audited_at": "2026-12-15T11:00:00+00:00",
+   "billing": {
+    "plan": "Local Growth",
+    "monthly": 650,
+    "stripe": "active",
+    "provider": "Stripe (test mode)"
+   },
+   "draft": null
+  },
+  "p12": {
+   "id": "p12",
+   "name": "Maple Row Family Dentistry",
+   "trade": "dentist",
+   "city": "Madison",
+   "state": "WI",
+   "tz_offset": -6,
+   "phone": "(608) 555-0112",
+   "website": "https://maplerowfamilydentistry.example",
+   "gbp": {
+    "primary_category": "Dentist",
+    "hours_set": true,
+    "photos": 22,
+    "reviews": 146,
+    "rating": 4.9,
+    "review_response_rate": 0.08,
+    "last_post_days": null,
+    "description": true,
+    "services_listed": true
+   },
+   "site": {
+    "ssl": true,
+    "title": "Dentist in Madison, WI | Maple Row Family Dentistry",
+    "meta_description": "Maple Row Family Dentistry serves Madison and nearby areas. Call for same-week service.",
+    "h1": "Madison's trusted dentist",
+    "localbusiness_schema": false,
+    "nap_matches_gbp": true,
+    "mobile_lcp_s": 4.8,
+    "click_to_call": true
+   },
+   "competitors": [
+    {
+     "name": "Keystone Dentist Pros",
+     "rating": 4.8,
+     "reviews": 107
+    },
+    {
+     "name": "Keystone Dentist Co.",
+     "rating": 4.5,
+     "reviews": 247
+    },
+    {
+     "name": "Ironwood Dentist Group",
+     "rating": 4.8,
+     "reviews": 214
+    }
+   ],
+   "owner": {
+    "first_name": "Owen",
+    "email": "owen@maplerowfamilydentistry.example",
+    "email_status": "verified"
+   },
+   "is_chain": false,
+   "opted_out": false,
+   "history": "client",
+   "findings": [
+    {
+     "key": "gbp_category",
+     "area": "gbp",
+     "label": "Primary category matches the trade",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Primary category is \"Dentist\"",
+     "fix": "Set the primary category to \"Dentist\""
+    },
+    {
+     "key": "gbp_hours",
+     "area": "gbp",
+     "label": "Opening hours are set",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Opening hours are set",
+     "fix": "Add opening hours, including holiday hours"
+    },
+    {
+     "key": "gbp_photos",
+     "area": "gbp",
+     "label": "At least 10 real photos",
+     "passed": true,
+     "weight": 5,
+     "evidence": "22 photos on the profile",
+     "fix": "Add photos of the team, vans and finished jobs"
+    },
+    {
+     "key": "gbp_reviews",
+     "area": "gbp",
+     "label": "Review count close to the map-pack leaders",
+     "passed": true,
+     "weight": 10,
+     "evidence": "146 reviews, while the top 3 nearby average 189",
+     "fix": "Ask every finished job for a review with a short link"
+    },
+    {
+     "key": "gbp_rating",
+     "area": "gbp",
+     "label": "Rating of 4.3 or higher",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Rating is 4.9",
+     "fix": "Reply to low reviews and fix the cause"
+    },
+    {
+     "key": "gbp_replies",
+     "area": "gbp",
+     "label": "Owner replies to most reviews",
+     "passed": false,
+     "weight": 8,
+     "evidence": "The owner replied to 8% of reviews",
+     "fix": "Reply to every review within 2 days"
+    },
+    {
+     "key": "gbp_posts",
+     "area": "gbp",
+     "label": "Google post in the last 30 days",
+     "passed": false,
+     "weight": 5,
+     "evidence": "No Google posts yet",
+     "fix": "Post one offer or job photo every week"
+    },
+    {
+     "key": "gbp_description",
+     "area": "gbp",
+     "label": "Business description filled in",
+     "passed": true,
+     "weight": 4,
+     "evidence": "Description is filled in",
+     "fix": "Write a 600-character description with services and areas"
+    },
+    {
+     "key": "gbp_services",
+     "area": "gbp",
+     "label": "Services listed",
+     "passed": true,
+     "weight": 3,
+     "evidence": "Services are listed",
+     "fix": "List every service with a short description"
+    },
+    {
+     "key": "site_ssl",
+     "area": "site",
+     "label": "Site loads over HTTPS",
+     "passed": true,
+     "weight": 6,
+     "evidence": "HTTPS works",
+     "fix": "Install an SSL certificate and redirect HTTP to HTTPS"
+    },
+    {
+     "key": "site_title",
+     "area": "site",
+     "label": "Home page title names the trade and city",
+     "passed": true,
+     "weight": 8,
+     "evidence": "Home page title is \"Dentist in Madison, WI | Maple Row Family Dentistry\"",
+     "fix": "Use a title like \"Dentist in Madison, WI | Maple Row Family Dentistry\""
+    },
+    {
+     "key": "site_meta",
+     "area": "site",
+     "label": "Meta description present",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Meta description is set",
+     "fix": "Write a 150-character description with the city and a call to action"
+    },
+    {
+     "key": "site_h1",
+     "area": "site",
+     "label": "Main heading (H1) present",
+     "passed": true,
+     "weight": 4,
+     "evidence": "H1 is \"Madison's trusted dentist\"",
+     "fix": "Add one H1 that names the service and the city"
+    },
+    {
+     "key": "site_schema",
+     "area": "site",
+     "label": "LocalBusiness schema",
+     "passed": false,
+     "weight": 8,
+     "evidence": "No LocalBusiness schema on the home page",
+     "fix": "Add LocalBusiness JSON-LD with name, address, phone and hours"
+    },
+    {
+     "key": "site_nap",
+     "area": "site",
+     "label": "Name, address and phone match Google",
+     "passed": true,
+     "weight": 8,
+     "evidence": "Name, address and phone match the Google profile",
+     "fix": "Use the same name, address and phone everywhere"
+    },
+    {
+     "key": "site_speed",
+     "area": "site",
+     "label": "Mobile page loads in 2.5 s or less",
+     "passed": false,
+     "weight": 6,
+     "evidence": "Main content takes 4.8 s to load on mobile",
+     "fix": "Compress images and defer scripts that block the page"
+    },
+    {
+     "key": "site_call",
+     "area": "site",
+     "label": "Tap-to-call button on mobile",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Tap-to-call works",
+     "fix": "Add a sticky tap-to-call button for mobile visitors"
+    }
+   ],
+   "rank": {
+    "health": 73,
+    "gbp": 37,
+    "site": 36,
+    "opportunity": 27,
+    "tier": "warm"
+   },
+   "gaps": [
+    "gbp_replies",
+    "site_schema",
+    "site_speed"
+   ],
+   "status": "client",
+   "audited_at": "2026-12-15T11:00:00+00:00",
+   "billing": {
+    "plan": "Local Growth Plus",
+    "monthly": 900,
+    "stripe": "active",
+    "provider": "Stripe (test mode)"
+   },
+   "draft": null
+  },
+  "p13": {
+   "id": "p13",
+   "name": "Lantern Electric Services",
+   "trade": "electrician",
+   "city": "Chattanooga",
+   "state": "TN",
+   "tz_offset": -5,
+   "phone": "(423) 555-0113",
+   "website": "https://lanternelectricservices.example",
+   "gbp": {
+    "primary_category": "Electrician",
+    "hours_set": true,
+    "photos": 45,
+    "reviews": 27,
+    "rating": 4.5,
+    "review_response_rate": 0.18,
+    "last_post_days": null,
+    "description": true,
+    "services_listed": true
+   },
+   "site": {
+    "ssl": true,
+    "title": "Home | Lantern Electric Services",
+    "meta_description": "Lantern Electric Services serves Chattanooga and nearby areas. Call for same-week service.",
+    "h1": "Chattanooga's trusted electrician",
+    "localbusiness_schema": false,
+    "nap_matches_gbp": false,
+    "mobile_lcp_s": 2.4,
+    "click_to_call": true
+   },
+   "competitors": [
+    {
+     "name": "Trueline Electrician Pros",
+     "rating": 4.8,
+     "reviews": 164
+    },
+    {
+     "name": "Liberty Electrician Co.",
+     "rating": 4.9,
+     "reviews": 212
+    },
+    {
+     "name": "Beacon Electrician Group",
+     "rating": 4.5,
+     "reviews": 102
+    }
+   ],
+   "owner": {
+    "first_name": "Keisha",
+    "email": "keisha@lanternelectricservices.example",
+    "email_status": "invalid"
+   },
+   "is_chain": false,
+   "opted_out": false,
+   "history": null,
+   "findings": [
+    {
+     "key": "gbp_category",
+     "area": "gbp",
+     "label": "Primary category matches the trade",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Primary category is \"Electrician\"",
+     "fix": "Set the primary category to \"Electrician\""
+    },
+    {
+     "key": "gbp_hours",
+     "area": "gbp",
+     "label": "Opening hours are set",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Opening hours are set",
+     "fix": "Add opening hours, including holiday hours"
+    },
+    {
+     "key": "gbp_photos",
+     "area": "gbp",
+     "label": "At least 10 real photos",
+     "passed": true,
+     "weight": 5,
+     "evidence": "45 photos on the profile",
+     "fix": "Add photos of the team, vans and finished jobs"
+    },
+    {
+     "key": "gbp_reviews",
+     "area": "gbp",
+     "label": "Review count close to the map-pack leaders",
+     "passed": false,
+     "weight": 10,
+     "evidence": "27 reviews, while the top 3 nearby average 159",
+     "fix": "Ask every finished job for a review with a short link"
+    },
+    {
+     "key": "gbp_rating",
+     "area": "gbp",
+     "label": "Rating of 4.3 or higher",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Rating is 4.5",
+     "fix": "Reply to low reviews and fix the cause"
+    },
+    {
+     "key": "gbp_replies",
+     "area": "gbp",
+     "label": "Owner replies to most reviews",
+     "passed": false,
+     "weight": 8,
+     "evidence": "The owner replied to 18% of reviews",
+     "fix": "Reply to every review within 2 days"
+    },
+    {
+     "key": "gbp_posts",
+     "area": "gbp",
+     "label": "Google post in the last 30 days",
+     "passed": false,
+     "weight": 5,
+     "evidence": "No Google posts yet",
+     "fix": "Post one offer or job photo every week"
+    },
+    {
+     "key": "gbp_description",
+     "area": "gbp",
+     "label": "Business description filled in",
+     "passed": true,
+     "weight": 4,
+     "evidence": "Description is filled in",
+     "fix": "Write a 600-character description with services and areas"
+    },
+    {
+     "key": "gbp_services",
+     "area": "gbp",
+     "label": "Services listed",
+     "passed": true,
+     "weight": 3,
+     "evidence": "Services are listed",
+     "fix": "List every service with a short description"
+    },
+    {
+     "key": "site_ssl",
+     "area": "site",
+     "label": "Site loads over HTTPS",
+     "passed": true,
+     "weight": 6,
+     "evidence": "HTTPS works",
+     "fix": "Install an SSL certificate and redirect HTTP to HTTPS"
+    },
+    {
+     "key": "site_title",
+     "area": "site",
+     "label": "Home page title names the trade and city",
+     "passed": false,
+     "weight": 8,
+     "evidence": "Home page title is \"Home | Lantern Electric Services\"",
+     "fix": "Use a title like \"Electrician in Chattanooga, TN | Lantern Electric Services\""
+    },
+    {
+     "key": "site_meta",
+     "area": "site",
+     "label": "Meta description present",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Meta description is set",
+     "fix": "Write a 150-character description with the city and a call to action"
+    },
+    {
+     "key": "site_h1",
+     "area": "site",
+     "label": "Main heading (H1) present",
+     "passed": true,
+     "weight": 4,
+     "evidence": "H1 is \"Chattanooga's trusted electrician\"",
+     "fix": "Add one H1 that names the service and the city"
+    },
+    {
+     "key": "site_schema",
+     "area": "site",
+     "label": "LocalBusiness schema",
+     "passed": false,
+     "weight": 8,
+     "evidence": "No LocalBusiness schema on the home page",
+     "fix": "Add LocalBusiness JSON-LD with name, address, phone and hours"
+    },
+    {
+     "key": "site_nap",
+     "area": "site",
+     "label": "Name, address and phone match Google",
+     "passed": false,
+     "weight": 8,
+     "evidence": "The phone number on the site differs from the Google profile",
+     "fix": "Use the same name, address and phone everywhere"
+    },
+    {
+     "key": "site_speed",
+     "area": "site",
+     "label": "Mobile page loads in 2.5 s or less",
+     "passed": true,
+     "weight": 6,
+     "evidence": "Main content takes 2.4 s to load on mobile",
+     "fix": "Compress images and defer scripts that block the page"
+    },
+    {
+     "key": "site_call",
+     "area": "site",
+     "label": "Tap-to-call button on mobile",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Tap-to-call works",
+     "fix": "Add a sticky tap-to-call button for mobile visitors"
+    }
+   ],
+   "rank": {
+    "health": 53,
+    "gbp": 27,
+    "site": 26,
+    "opportunity": 47,
+    "tier": "hot"
+   },
+   "gaps": [
+    "gbp_reviews",
+    "gbp_replies",
+    "site_nap"
+   ],
+   "status": "audited",
+   "audited_at": "2026-12-15T11:00:00+00:00",
+   "blocked": "Email check says invalid, not verified",
+   "draft": null
+  },
+  "p14": {
+   "id": "p14",
+   "name": "Pinehollow Lawn & Garden",
+   "trade": "landscaper",
+   "city": "Lexington",
+   "state": "KY",
+   "tz_offset": -5,
+   "phone": "(859) 555-0114",
+   "website": "https://pinehollowlawnandgarden.example",
+   "gbp": {
+    "primary_category": "Landscaper",
+    "hours_set": false,
+    "photos": 56,
+    "reviews": 14,
+    "rating": 4.1,
+    "review_response_rate": 0.93,
+    "last_post_days": 76,
+    "description": true,
+    "services_listed": false
+   },
+   "site": {
+    "ssl": true,
+    "title": "Landscaper in Lexington, KY | Pinehollow Lawn & Garden",
+    "meta_description": "Pinehollow Lawn & Garden serves Lexington and nearby areas. Call for same-week service.",
+    "h1": "Lexington's trusted landscaper",
+    "localbusiness_schema": false,
+    "nap_matches_gbp": true,
+    "mobile_lcp_s": 1.9,
+    "click_to_call": false
+   },
+   "competitors": [
+    {
+     "name": "Trueline Landscaper Pros",
+     "rating": 4.7,
+     "reviews": 216
+    },
+    {
+     "name": "Apex Landscaper Co.",
+     "rating": 4.9,
+     "reviews": 138
+    },
+    {
+     "name": "Crestview Landscaper Group",
+     "rating": 4.8,
+     "reviews": 167
+    }
+   ],
+   "owner": {
+    "first_name": "Henry",
+    "email": "henry@pinehollowlawnandgarden.example",
+    "email_status": "verified"
+   },
+   "is_chain": false,
+   "opted_out": true,
+   "history": null,
+   "findings": [
+    {
+     "key": "gbp_category",
+     "area": "gbp",
+     "label": "Primary category matches the trade",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Primary category is \"Landscaper\"",
+     "fix": "Set the primary category to \"Landscaper\""
+    },
+    {
+     "key": "gbp_hours",
+     "area": "gbp",
+     "label": "Opening hours are set",
+     "passed": false,
+     "weight": 5,
+     "evidence": "No opening hours on the profile",
+     "fix": "Add opening hours, including holiday hours"
+    },
+    {
+     "key": "gbp_photos",
+     "area": "gbp",
+     "label": "At least 10 real photos",
+     "passed": true,
+     "weight": 5,
+     "evidence": "56 photos on the profile",
+     "fix": "Add photos of the team, vans and finished jobs"
+    },
+    {
+     "key": "gbp_reviews",
+     "area": "gbp",
+     "label": "Review count close to the map-pack leaders",
+     "passed": false,
+     "weight": 10,
+     "evidence": "14 reviews, while the top 3 nearby average 174",
+     "fix": "Ask every finished job for a review with a short link"
+    },
+    {
+     "key": "gbp_rating",
+     "area": "gbp",
+     "label": "Rating of 4.3 or higher",
+     "passed": false,
+     "weight": 5,
+     "evidence": "Rating is 4.1",
+     "fix": "Reply to low reviews and fix the cause"
+    },
+    {
+     "key": "gbp_replies",
+     "area": "gbp",
+     "label": "Owner replies to most reviews",
+     "passed": true,
+     "weight": 8,
+     "evidence": "The owner replied to 93% of reviews",
+     "fix": "Reply to every review within 2 days"
+    },
+    {
+     "key": "gbp_posts",
+     "area": "gbp",
+     "label": "Google post in the last 30 days",
+     "passed": false,
+     "weight": 5,
+     "evidence": "Last Google post was 76 days ago",
+     "fix": "Post one offer or job photo every week"
+    },
+    {
+     "key": "gbp_description",
+     "area": "gbp",
+     "label": "Business description filled in",
+     "passed": true,
+     "weight": 4,
+     "evidence": "Description is filled in",
+     "fix": "Write a 600-character description with services and areas"
+    },
+    {
+     "key": "gbp_services",
+     "area": "gbp",
+     "label": "Services listed",
+     "passed": false,
+     "weight": 3,
+     "evidence": "No services listed on the profile",
+     "fix": "List every service with a short description"
+    },
+    {
+     "key": "site_ssl",
+     "area": "site",
+     "label": "Site loads over HTTPS",
+     "passed": true,
+     "weight": 6,
+     "evidence": "HTTPS works",
+     "fix": "Install an SSL certificate and redirect HTTP to HTTPS"
+    },
+    {
+     "key": "site_title",
+     "area": "site",
+     "label": "Home page title names the trade and city",
+     "passed": true,
+     "weight": 8,
+     "evidence": "Home page title is \"Landscaper in Lexington, KY | Pinehollow Lawn & Garden\"",
+     "fix": "Use a title like \"Landscaper in Lexington, KY | Pinehollow Lawn & Garden\""
+    },
+    {
+     "key": "site_meta",
+     "area": "site",
+     "label": "Meta description present",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Meta description is set",
+     "fix": "Write a 150-character description with the city and a call to action"
+    },
+    {
+     "key": "site_h1",
+     "area": "site",
+     "label": "Main heading (H1) present",
+     "passed": true,
+     "weight": 4,
+     "evidence": "H1 is \"Lexington's trusted landscaper\"",
+     "fix": "Add one H1 that names the service and the city"
+    },
+    {
+     "key": "site_schema",
+     "area": "site",
+     "label": "LocalBusiness schema",
+     "passed": false,
+     "weight": 8,
+     "evidence": "No LocalBusiness schema on the home page",
+     "fix": "Add LocalBusiness JSON-LD with name, address, phone and hours"
+    },
+    {
+     "key": "site_nap",
+     "area": "site",
+     "label": "Name, address and phone match Google",
+     "passed": true,
+     "weight": 8,
+     "evidence": "Name, address and phone match the Google profile",
+     "fix": "Use the same name, address and phone everywhere"
+    },
+    {
+     "key": "site_speed",
+     "area": "site",
+     "label": "Mobile page loads in 2.5 s or less",
+     "passed": true,
+     "weight": 6,
+     "evidence": "Main content takes 1.9 s to load on mobile",
+     "fix": "Compress images and defer scripts that block the page"
+    },
+    {
+     "key": "site_call",
+     "area": "site",
+     "label": "Tap-to-call button on mobile",
+     "passed": false,
+     "weight": 5,
+     "evidence": "No tap-to-call button on mobile",
+     "fix": "Add a sticky tap-to-call button for mobile visitors"
+    }
+   ],
+   "rank": {
+    "health": 59,
+    "gbp": 22,
+    "site": 37,
+    "opportunity": 41,
+    "tier": "warm"
+   },
+   "gaps": [
+    "gbp_reviews",
+    "site_schema",
+    "gbp_hours"
+   ],
+   "status": "audited",
+   "audited_at": "2026-12-15T11:00:00+00:00",
+   "blocked": "On the opt-out list",
+   "draft": null
+  },
+  "p15": {
+   "id": "p15",
+   "name": "Torque Street Garage",
+   "trade": "auto repair",
+   "city": "Mesa",
+   "state": "AZ",
+   "tz_offset": -7,
+   "phone": "(480) 555-0115",
+   "website": "https://torquestreetgarage.example",
+   "gbp": {
+    "primary_category": "Auto repair shop",
+    "hours_set": true,
+    "photos": 60,
+    "reviews": 151,
+    "rating": 4.6,
+    "review_response_rate": 0.18,
+    "last_post_days": 138,
+    "description": true,
+    "services_listed": true
+   },
+   "site": {
+    "ssl": true,
+    "title": "Auto Repair in Mesa, AZ | Torque Street Garage",
+    "meta_description": null,
+    "h1": "Mesa's trusted auto repair",
+    "localbusiness_schema": false,
+    "nap_matches_gbp": true,
+    "mobile_lcp_s": 5.8,
+    "click_to_call": true
+   },
+   "competitors": [
+    {
+     "name": "Crestview Auto Pros",
+     "rating": 4.8,
+     "reviews": 138
+    },
+    {
+     "name": "Crestview Auto Co.",
+     "rating": 4.8,
+     "reviews": 98
+    },
+    {
+     "name": "Liberty Auto Group",
+     "rating": 4.6,
+     "reviews": 115
+    }
+   ],
+   "owner": {
+    "first_name": "Victor",
+    "email": "victor@torquestreetgarage.example",
+    "email_status": "verified"
+   },
+   "is_chain": false,
+   "opted_out": false,
+   "history": null,
+   "findings": [
+    {
+     "key": "gbp_category",
+     "area": "gbp",
+     "label": "Primary category matches the trade",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Primary category is \"Auto repair shop\"",
+     "fix": "Set the primary category to \"Auto repair shop\""
+    },
+    {
+     "key": "gbp_hours",
+     "area": "gbp",
+     "label": "Opening hours are set",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Opening hours are set",
+     "fix": "Add opening hours, including holiday hours"
+    },
+    {
+     "key": "gbp_photos",
+     "area": "gbp",
+     "label": "At least 10 real photos",
+     "passed": true,
+     "weight": 5,
+     "evidence": "60 photos on the profile",
+     "fix": "Add photos of the team, vans and finished jobs"
+    },
+    {
+     "key": "gbp_reviews",
+     "area": "gbp",
+     "label": "Review count close to the map-pack leaders",
+     "passed": true,
+     "weight": 10,
+     "evidence": "151 reviews, while the top 3 nearby average 117",
+     "fix": "Ask every finished job for a review with a short link"
+    },
+    {
+     "key": "gbp_rating",
+     "area": "gbp",
+     "label": "Rating of 4.3 or higher",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Rating is 4.6",
+     "fix": "Reply to low reviews and fix the cause"
+    },
+    {
+     "key": "gbp_replies",
+     "area": "gbp",
+     "label": "Owner replies to most reviews",
+     "passed": false,
+     "weight": 8,
+     "evidence": "The owner replied to 18% of reviews",
+     "fix": "Reply to every review within 2 days"
+    },
+    {
+     "key": "gbp_posts",
+     "area": "gbp",
+     "label": "Google post in the last 30 days",
+     "passed": false,
+     "weight": 5,
+     "evidence": "Last Google post was 138 days ago",
+     "fix": "Post one offer or job photo every week"
+    },
+    {
+     "key": "gbp_description",
+     "area": "gbp",
+     "label": "Business description filled in",
+     "passed": true,
+     "weight": 4,
+     "evidence": "Description is filled in",
+     "fix": "Write a 600-character description with services and areas"
+    },
+    {
+     "key": "gbp_services",
+     "area": "gbp",
+     "label": "Services listed",
+     "passed": true,
+     "weight": 3,
+     "evidence": "Services are listed",
+     "fix": "List every service with a short description"
+    },
+    {
+     "key": "site_ssl",
+     "area": "site",
+     "label": "Site loads over HTTPS",
+     "passed": true,
+     "weight": 6,
+     "evidence": "HTTPS works",
+     "fix": "Install an SSL certificate and redirect HTTP to HTTPS"
+    },
+    {
+     "key": "site_title",
+     "area": "site",
+     "label": "Home page title names the trade and city",
+     "passed": true,
+     "weight": 8,
+     "evidence": "Home page title is \"Auto Repair in Mesa, AZ | Torque Street Garage\"",
+     "fix": "Use a title like \"Auto repair shop in Mesa, AZ | Torque Street Garage\""
+    },
+    {
+     "key": "site_meta",
+     "area": "site",
+     "label": "Meta description present",
+     "passed": false,
+     "weight": 5,
+     "evidence": "Home page has no meta description",
+     "fix": "Write a 150-character description with the city and a call to action"
+    },
+    {
+     "key": "site_h1",
+     "area": "site",
+     "label": "Main heading (H1) present",
+     "passed": true,
+     "weight": 4,
+     "evidence": "H1 is \"Mesa's trusted auto repair\"",
+     "fix": "Add one H1 that names the service and the city"
+    },
+    {
+     "key": "site_schema",
+     "area": "site",
+     "label": "LocalBusiness schema",
+     "passed": false,
+     "weight": 8,
+     "evidence": "No LocalBusiness schema on the home page",
+     "fix": "Add LocalBusiness JSON-LD with name, address, phone and hours"
+    },
+    {
+     "key": "site_nap",
+     "area": "site",
+     "label": "Name, address and phone match Google",
+     "passed": true,
+     "weight": 8,
+     "evidence": "Name, address and phone match the Google profile",
+     "fix": "Use the same name, address and phone everywhere"
+    },
+    {
+     "key": "site_speed",
+     "area": "site",
+     "label": "Mobile page loads in 2.5 s or less",
+     "passed": false,
+     "weight": 6,
+     "evidence": "Main content takes 5.8 s to load on mobile",
+     "fix": "Compress images and defer scripts that block the page"
+    },
+    {
+     "key": "site_call",
+     "area": "site",
+     "label": "Tap-to-call button on mobile",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Tap-to-call works",
+     "fix": "Add a sticky tap-to-call button for mobile visitors"
+    }
+   ],
+   "rank": {
+    "health": 68,
+    "gbp": 37,
+    "site": 31,
+    "opportunity": 32,
+    "tier": "warm"
+   },
+   "gaps": [
+    "gbp_replies",
+    "site_schema",
+    "site_speed"
+   ],
+   "status": "pending",
+   "audited_at": "2026-12-15T11:00:00+00:00",
+   "draft": {
+    "id": "d-p15",
+    "prospect_id": "p15",
+    "status": "pending",
+    "created_at": "2026-12-15T11:00:00+00:00",
+    "subject": "Victor, 3 quick fixes for Torque Street Garage on Google",
+    "body": "Hi Victor,\n\nI looked at Torque Street Garage's Google listing and website this morning. 3 things stood out:\n\n1. The owner replied to 18% of reviews. Reply to every review within 2 days.\n2. No LocalBusiness schema on the home page. Add LocalBusiness JSON-LD with name, address, phone and hours.\n3. Main content takes 5.8 s to load on mobile. Compress images and defer scripts that block the page.\n\nEach one is a quick fix, and together they help you show up when people near Mesa search for a mechanic.\n\nWant the full one-page audit? It's free, no call needed.\n\nSam Rivera\nStreetlevel Local (demo agency)\n\nReply \"no thanks\" and I won't email again.",
+    "writer": "template",
+    "evidence_keys": [
+     "gbp_replies",
+     "site_schema",
+     "site_speed"
+    ]
+   }
+  },
+  "p16": {
+   "id": "p16",
+   "name": "Fieldguard Pest Solutions",
+   "trade": "pest control",
+   "city": "Greenville",
+   "state": "SC",
+   "tz_offset": -5,
+   "phone": "(864) 555-0116",
+   "website": "https://fieldguardpestsolutions.example",
+   "gbp": {
+    "primary_category": "Pest control service",
+    "hours_set": true,
+    "photos": 26,
+    "reviews": 143,
+    "rating": 4.5,
+    "review_response_rate": 0.85,
+    "last_post_days": 157,
+    "description": true,
+    "services_listed": true
+   },
+   "site": {
+    "ssl": true,
+    "title": "Pest Control in Greenville, SC | Fieldguard Pest Solutions",
+    "meta_description": "Fieldguard Pest Solutions serves Greenville and nearby areas. Call for same-week service.",
+    "h1": "Greenville's trusted pest control",
+    "localbusiness_schema": true,
+    "nap_matches_gbp": true,
+    "mobile_lcp_s": 1.4,
+    "click_to_call": true
+   },
+   "competitors": [
+    {
+     "name": "Liberty Pest Pros",
+     "rating": 4.8,
+     "reviews": 217
+    },
+    {
+     "name": "Beacon Pest Co.",
+     "rating": 4.5,
+     "reviews": 185
+    },
+    {
+     "name": "Trueline Pest Group",
+     "rating": 4.6,
+     "reviews": 250
+    }
+   ],
+   "owner": {
+    "first_name": "Monica",
+    "email": "monica@fieldguardpestsolutions.example",
+    "email_status": "verified"
+   },
+   "is_chain": false,
+   "opted_out": false,
+   "history": null,
+   "findings": [
+    {
+     "key": "gbp_category",
+     "area": "gbp",
+     "label": "Primary category matches the trade",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Primary category is \"Pest control service\"",
+     "fix": "Set the primary category to \"Pest control service\""
+    },
+    {
+     "key": "gbp_hours",
+     "area": "gbp",
+     "label": "Opening hours are set",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Opening hours are set",
+     "fix": "Add opening hours, including holiday hours"
+    },
+    {
+     "key": "gbp_photos",
+     "area": "gbp",
+     "label": "At least 10 real photos",
+     "passed": true,
+     "weight": 5,
+     "evidence": "26 photos on the profile",
+     "fix": "Add photos of the team, vans and finished jobs"
+    },
+    {
+     "key": "gbp_reviews",
+     "area": "gbp",
+     "label": "Review count close to the map-pack leaders",
+     "passed": true,
+     "weight": 10,
+     "evidence": "143 reviews, while the top 3 nearby average 217",
+     "fix": "Ask every finished job for a review with a short link"
+    },
+    {
+     "key": "gbp_rating",
+     "area": "gbp",
+     "label": "Rating of 4.3 or higher",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Rating is 4.5",
+     "fix": "Reply to low reviews and fix the cause"
+    },
+    {
+     "key": "gbp_replies",
+     "area": "gbp",
+     "label": "Owner replies to most reviews",
+     "passed": true,
+     "weight": 8,
+     "evidence": "The owner replied to 85% of reviews",
+     "fix": "Reply to every review within 2 days"
+    },
+    {
+     "key": "gbp_posts",
+     "area": "gbp",
+     "label": "Google post in the last 30 days",
+     "passed": false,
+     "weight": 5,
+     "evidence": "Last Google post was 157 days ago",
+     "fix": "Post one offer or job photo every week"
+    },
+    {
+     "key": "gbp_description",
+     "area": "gbp",
+     "label": "Business description filled in",
+     "passed": true,
+     "weight": 4,
+     "evidence": "Description is filled in",
+     "fix": "Write a 600-character description with services and areas"
+    },
+    {
+     "key": "gbp_services",
+     "area": "gbp",
+     "label": "Services listed",
+     "passed": true,
+     "weight": 3,
+     "evidence": "Services are listed",
+     "fix": "List every service with a short description"
+    },
+    {
+     "key": "site_ssl",
+     "area": "site",
+     "label": "Site loads over HTTPS",
+     "passed": true,
+     "weight": 6,
+     "evidence": "HTTPS works",
+     "fix": "Install an SSL certificate and redirect HTTP to HTTPS"
+    },
+    {
+     "key": "site_title",
+     "area": "site",
+     "label": "Home page title names the trade and city",
+     "passed": true,
+     "weight": 8,
+     "evidence": "Home page title is \"Pest Control in Greenville, SC | Fieldguard Pest Solutions\"",
+     "fix": "Use a title like \"Pest control service in Greenville, SC | Fieldguard Pest Solutions\""
+    },
+    {
+     "key": "site_meta",
+     "area": "site",
+     "label": "Meta description present",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Meta description is set",
+     "fix": "Write a 150-character description with the city and a call to action"
+    },
+    {
+     "key": "site_h1",
+     "area": "site",
+     "label": "Main heading (H1) present",
+     "passed": true,
+     "weight": 4,
+     "evidence": "H1 is \"Greenville's trusted pest control\"",
+     "fix": "Add one H1 that names the service and the city"
+    },
+    {
+     "key": "site_schema",
+     "area": "site",
+     "label": "LocalBusiness schema",
+     "passed": true,
+     "weight": 8,
+     "evidence": "LocalBusiness schema found",
+     "fix": "Add LocalBusiness JSON-LD with name, address, phone and hours"
+    },
+    {
+     "key": "site_nap",
+     "area": "site",
+     "label": "Name, address and phone match Google",
+     "passed": true,
+     "weight": 8,
+     "evidence": "Name, address and phone match the Google profile",
+     "fix": "Use the same name, address and phone everywhere"
+    },
+    {
+     "key": "site_speed",
+     "area": "site",
+     "label": "Mobile page loads in 2.5 s or less",
+     "passed": true,
+     "weight": 6,
+     "evidence": "Main content takes 1.4 s to load on mobile",
+     "fix": "Compress images and defer scripts that block the page"
+    },
+    {
+     "key": "site_call",
+     "area": "site",
+     "label": "Tap-to-call button on mobile",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Tap-to-call works",
+     "fix": "Add a sticky tap-to-call button for mobile visitors"
+    }
+   ],
+   "rank": {
+    "health": 95,
+    "gbp": 45,
+    "site": 50,
+    "opportunity": 5,
+    "tier": "cool"
+   },
+   "gaps": [
+    "gbp_posts"
+   ],
+   "status": "audited",
+   "audited_at": "2026-12-15T11:00:00+00:00",
+   "blocked": "Site and profile are already in good shape",
+   "draft": null
+  },
+  "p17": {
+   "id": "p17",
+   "name": "Harborview Smiles",
+   "trade": "dentist",
+   "city": "Portland",
+   "state": "ME",
+   "tz_offset": -5,
+   "phone": "(207) 555-0117",
+   "website": "https://harborviewsmiles.example",
+   "gbp": {
+    "primary_category": "Dentist",
+    "hours_set": true,
+    "photos": 43,
+    "reviews": 129,
+    "rating": 4.7,
+    "review_response_rate": 0.15,
+    "last_post_days": null,
+    "description": false,
+    "services_listed": true
+   },
+   "site": {
+    "ssl": true,
+    "title": "Dentist in Portland, ME | Harborview Smiles",
+    "meta_description": "Harborview Smiles serves Portland and nearby areas. Call for same-week service.",
+    "h1": "Portland's trusted dentist",
+    "localbusiness_schema": false,
+    "nap_matches_gbp": true,
+    "mobile_lcp_s": 4.1,
+    "click_to_call": true
+   },
+   "competitors": [
+    {
+     "name": "Redline Dentist Pros",
+     "rating": 4.6,
+     "reviews": 258
+    },
+    {
+     "name": "Trueline Dentist Co.",
+     "rating": 4.8,
+     "reviews": 237
+    },
+    {
+     "name": "Redline Dentist Group",
+     "rating": 4.9,
+     "reviews": 108
+    }
+   ],
+   "owner": {
+    "first_name": "Julia",
+    "email": "julia@harborviewsmiles.example",
+    "email_status": "verified"
+   },
+   "is_chain": false,
+   "opted_out": false,
+   "history": "sent",
+   "findings": [
+    {
+     "key": "gbp_category",
+     "area": "gbp",
+     "label": "Primary category matches the trade",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Primary category is \"Dentist\"",
+     "fix": "Set the primary category to \"Dentist\""
+    },
+    {
+     "key": "gbp_hours",
+     "area": "gbp",
+     "label": "Opening hours are set",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Opening hours are set",
+     "fix": "Add opening hours, including holiday hours"
+    },
+    {
+     "key": "gbp_photos",
+     "area": "gbp",
+     "label": "At least 10 real photos",
+     "passed": true,
+     "weight": 5,
+     "evidence": "43 photos on the profile",
+     "fix": "Add photos of the team, vans and finished jobs"
+    },
+    {
+     "key": "gbp_reviews",
+     "area": "gbp",
+     "label": "Review count close to the map-pack leaders",
+     "passed": true,
+     "weight": 10,
+     "evidence": "129 reviews, while the top 3 nearby average 201",
+     "fix": "Ask every finished job for a review with a short link"
+    },
+    {
+     "key": "gbp_rating",
+     "area": "gbp",
+     "label": "Rating of 4.3 or higher",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Rating is 4.7",
+     "fix": "Reply to low reviews and fix the cause"
+    },
+    {
+     "key": "gbp_replies",
+     "area": "gbp",
+     "label": "Owner replies to most reviews",
+     "passed": false,
+     "weight": 8,
+     "evidence": "The owner replied to 15% of reviews",
+     "fix": "Reply to every review within 2 days"
+    },
+    {
+     "key": "gbp_posts",
+     "area": "gbp",
+     "label": "Google post in the last 30 days",
+     "passed": false,
+     "weight": 5,
+     "evidence": "No Google posts yet",
+     "fix": "Post one offer or job photo every week"
+    },
+    {
+     "key": "gbp_description",
+     "area": "gbp",
+     "label": "Business description filled in",
+     "passed": false,
+     "weight": 4,
+     "evidence": "Business description is empty",
+     "fix": "Write a 600-character description with services and areas"
+    },
+    {
+     "key": "gbp_services",
+     "area": "gbp",
+     "label": "Services listed",
+     "passed": true,
+     "weight": 3,
+     "evidence": "Services are listed",
+     "fix": "List every service with a short description"
+    },
+    {
+     "key": "site_ssl",
+     "area": "site",
+     "label": "Site loads over HTTPS",
+     "passed": true,
+     "weight": 6,
+     "evidence": "HTTPS works",
+     "fix": "Install an SSL certificate and redirect HTTP to HTTPS"
+    },
+    {
+     "key": "site_title",
+     "area": "site",
+     "label": "Home page title names the trade and city",
+     "passed": true,
+     "weight": 8,
+     "evidence": "Home page title is \"Dentist in Portland, ME | Harborview Smiles\"",
+     "fix": "Use a title like \"Dentist in Portland, ME | Harborview Smiles\""
+    },
+    {
+     "key": "site_meta",
+     "area": "site",
+     "label": "Meta description present",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Meta description is set",
+     "fix": "Write a 150-character description with the city and a call to action"
+    },
+    {
+     "key": "site_h1",
+     "area": "site",
+     "label": "Main heading (H1) present",
+     "passed": true,
+     "weight": 4,
+     "evidence": "H1 is \"Portland's trusted dentist\"",
+     "fix": "Add one H1 that names the service and the city"
+    },
+    {
+     "key": "site_schema",
+     "area": "site",
+     "label": "LocalBusiness schema",
+     "passed": false,
+     "weight": 8,
+     "evidence": "No LocalBusiness schema on the home page",
+     "fix": "Add LocalBusiness JSON-LD with name, address, phone and hours"
+    },
+    {
+     "key": "site_nap",
+     "area": "site",
+     "label": "Name, address and phone match Google",
+     "passed": true,
+     "weight": 8,
+     "evidence": "Name, address and phone match the Google profile",
+     "fix": "Use the same name, address and phone everywhere"
+    },
+    {
+     "key": "site_speed",
+     "area": "site",
+     "label": "Mobile page loads in 2.5 s or less",
+     "passed": false,
+     "weight": 6,
+     "evidence": "Main content takes 4.1 s to load on mobile",
+     "fix": "Compress images and defer scripts that block the page"
+    },
+    {
+     "key": "site_call",
+     "area": "site",
+     "label": "Tap-to-call button on mobile",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Tap-to-call works",
+     "fix": "Add a sticky tap-to-call button for mobile visitors"
+    }
+   ],
+   "rank": {
+    "health": 69,
+    "gbp": 33,
+    "site": 36,
+    "opportunity": 31,
+    "tier": "warm"
+   },
+   "gaps": [
+    "gbp_replies",
+    "site_schema",
+    "site_speed"
+   ],
+   "status": "sent",
+   "audited_at": "2026-12-15T11:00:00+00:00",
+   "draft": null
+  },
+  "p18": {
+   "id": "p18",
+   "name": "Oakridge Climate Pros",
+   "trade": "hvac",
+   "city": "Little Rock",
+   "state": "AR",
+   "tz_offset": -6,
+   "phone": "(501) 555-0118",
+   "website": "https://oakridgeclimatepros.example",
+   "gbp": {
+    "primary_category": "HVAC contractor",
+    "hours_set": true,
+    "photos": 5,
+    "reviews": 12,
+    "rating": 4.0,
+    "review_response_rate": 0.21,
+    "last_post_days": null,
+    "description": true,
+    "services_listed": true
+   },
+   "site": {
+    "ssl": true,
+    "title": "Home | Oakridge Climate Pros",
+    "meta_description": "Oakridge Climate Pros serves Little Rock and nearby areas. Call for same-week service.",
+    "h1": "Little Rock's trusted HVAC",
+    "localbusiness_schema": false,
+    "nap_matches_gbp": true,
+    "mobile_lcp_s": 1.6,
+    "click_to_call": false
+   },
+   "competitors": [
+    {
+     "name": "Evergreen HVAC Pros",
+     "rating": 4.5,
+     "reviews": 231
+    },
+    {
+     "name": "Apex HVAC Co.",
+     "rating": 4.6,
+     "reviews": 241
+    },
+    {
+     "name": "Evergreen HVAC Group",
+     "rating": 4.7,
+     "reviews": 242
+    }
+   ],
+   "owner": {
+    "first_name": "Derek",
+    "email": "derek@oakridgeclimatepros.example",
+    "email_status": "verified"
+   },
+   "is_chain": false,
+   "opted_out": false,
+   "history": "replied_no",
+   "findings": [
+    {
+     "key": "gbp_category",
+     "area": "gbp",
+     "label": "Primary category matches the trade",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Primary category is \"HVAC contractor\"",
+     "fix": "Set the primary category to \"HVAC contractor\""
+    },
+    {
+     "key": "gbp_hours",
+     "area": "gbp",
+     "label": "Opening hours are set",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Opening hours are set",
+     "fix": "Add opening hours, including holiday hours"
+    },
+    {
+     "key": "gbp_photos",
+     "area": "gbp",
+     "label": "At least 10 real photos",
+     "passed": false,
+     "weight": 5,
+     "evidence": "5 photos on the profile",
+     "fix": "Add photos of the team, vans and finished jobs"
+    },
+    {
+     "key": "gbp_reviews",
+     "area": "gbp",
+     "label": "Review count close to the map-pack leaders",
+     "passed": false,
+     "weight": 10,
+     "evidence": "12 reviews, while the top 3 nearby average 238",
+     "fix": "Ask every finished job for a review with a short link"
+    },
+    {
+     "key": "gbp_rating",
+     "area": "gbp",
+     "label": "Rating of 4.3 or higher",
+     "passed": false,
+     "weight": 5,
+     "evidence": "Rating is 4.0",
+     "fix": "Reply to low reviews and fix the cause"
+    },
+    {
+     "key": "gbp_replies",
+     "area": "gbp",
+     "label": "Owner replies to most reviews",
+     "passed": false,
+     "weight": 8,
+     "evidence": "The owner replied to 21% of reviews",
+     "fix": "Reply to every review within 2 days"
+    },
+    {
+     "key": "gbp_posts",
+     "area": "gbp",
+     "label": "Google post in the last 30 days",
+     "passed": false,
+     "weight": 5,
+     "evidence": "No Google posts yet",
+     "fix": "Post one offer or job photo every week"
+    },
+    {
+     "key": "gbp_description",
+     "area": "gbp",
+     "label": "Business description filled in",
+     "passed": true,
+     "weight": 4,
+     "evidence": "Description is filled in",
+     "fix": "Write a 600-character description with services and areas"
+    },
+    {
+     "key": "gbp_services",
+     "area": "gbp",
+     "label": "Services listed",
+     "passed": true,
+     "weight": 3,
+     "evidence": "Services are listed",
+     "fix": "List every service with a short description"
+    },
+    {
+     "key": "site_ssl",
+     "area": "site",
+     "label": "Site loads over HTTPS",
+     "passed": true,
+     "weight": 6,
+     "evidence": "HTTPS works",
+     "fix": "Install an SSL certificate and redirect HTTP to HTTPS"
+    },
+    {
+     "key": "site_title",
+     "area": "site",
+     "label": "Home page title names the trade and city",
+     "passed": false,
+     "weight": 8,
+     "evidence": "Home page title is \"Home | Oakridge Climate Pros\"",
+     "fix": "Use a title like \"HVAC contractor in Little Rock, AR | Oakridge Climate Pros\""
+    },
+    {
+     "key": "site_meta",
+     "area": "site",
+     "label": "Meta description present",
+     "passed": true,
+     "weight": 5,
+     "evidence": "Meta description is set",
+     "fix": "Write a 150-character description with the city and a call to action"
+    },
+    {
+     "key": "site_h1",
+     "area": "site",
+     "label": "Main heading (H1) present",
+     "passed": true,
+     "weight": 4,
+     "evidence": "H1 is \"Little Rock's trusted HVAC\"",
+     "fix": "Add one H1 that names the service and the city"
+    },
+    {
+     "key": "site_schema",
+     "area": "site",
+     "label": "LocalBusiness schema",
+     "passed": false,
+     "weight": 8,
+     "evidence": "No LocalBusiness schema on the home page",
+     "fix": "Add LocalBusiness JSON-LD with name, address, phone and hours"
+    },
+    {
+     "key": "site_nap",
+     "area": "site",
+     "label": "Name, address and phone match Google",
+     "passed": true,
+     "weight": 8,
+     "evidence": "Name, address and phone match the Google profile",
+     "fix": "Use the same name, address and phone everywhere"
+    },
+    {
+     "key": "site_speed",
+     "area": "site",
+     "label": "Mobile page loads in 2.5 s or less",
+     "passed": true,
+     "weight": 6,
+     "evidence": "Main content takes 1.6 s to load on mobile",
+     "fix": "Compress images and defer scripts that block the page"
+    },
+    {
+     "key": "site_call",
+     "area": "site",
+     "label": "Tap-to-call button on mobile",
+     "passed": false,
+     "weight": 5,
+     "evidence": "No tap-to-call button on mobile",
+     "fix": "Add a sticky tap-to-call button for mobile visitors"
+    }
+   ],
+   "rank": {
+    "health": 46,
+    "gbp": 17,
+    "site": 29,
+    "opportunity": 54,
+    "tier": "hot"
+   },
+   "gaps": [
+    "gbp_reviews",
+    "gbp_replies",
+    "site_schema"
+   ],
+   "status": "replied",
+   "audited_at": "2026-12-15T11:00:00+00:00",
+   "reply": {
+    "label": "Not now",
+    "snippet": "Busy season, maybe check back in March."
+   },
+   "draft": null
+  }
+ },
+ "approvals": [
+  {
+   "id": "d-p01",
+   "prospect_id": "p01",
+   "status": "pending",
+   "created_at": "2026-12-15T11:00:00+00:00",
+   "subject": "Dana, 3 quick fixes for Kettle Creek Plumbing on Google",
+   "body": "Hi Dana,\n\nI looked at Kettle Creek Plumbing's Google listing and website this morning. 3 things stood out:\n\n1. 23 reviews, while the top 3 nearby average 202. Ask every finished job for a review with a short link.\n2. The owner replied to 13% of reviews. Reply to every review within 2 days.\n3. No LocalBusiness schema on the home page. Add LocalBusiness JSON-LD with name, address, phone and hours.\n\nEach one is a quick fix, and together they help you show up when people near Boise search for a plumber.\n\nWant the full one-page audit? It's free, no call needed.\n\nSam Rivera\nStreetlevel Local (demo agency)\n\nReply \"no thanks\" and I won't email again.",
+   "writer": "template",
+   "evidence_keys": [
+    "gbp_reviews",
+    "gbp_replies",
+    "site_schema"
+   ]
+  },
+  {
+   "id": "d-p02",
+   "prospect_id": "p02",
+   "status": "pending",
+   "created_at": "2026-12-15T11:00:00+00:00",
+   "subject": "Marcus, 3 quick fixes for Ridgeback Roofing Co. on Google",
+   "body": "Hi Marcus,\n\nI looked at Ridgeback Roofing Co.'s Google listing and website this morning. 3 things stood out:\n\n1. 41 reviews, while the top 3 nearby average 203. Ask every finished job for a review with a short link.\n2. The owner replied to 3% of reviews. Reply to every review within 2 days.\n3. No LocalBusiness schema on the home page. Add LocalBusiness JSON-LD with name, address, phone and hours.\n\nEach one is a quick fix, and together they help you show up when people near Tulsa search for a roofer.\n\nWant the full one-page audit? It's free, no call needed.\n\nSam Rivera\nStreetlevel Local (demo agency)\n\nReply \"no thanks\" and I won't email again.",
+   "writer": "template",
+   "evidence_keys": [
+    "gbp_reviews",
+    "gbp_replies",
+    "site_schema"
+   ]
+  },
+  {
+   "id": "d-p04",
+   "prospect_id": "p04",
+   "status": "pending",
+   "created_at": "2026-12-15T11:00:00+00:00",
+   "subject": "Elena, 3 quick fixes for Bright Arbor Dental on Google",
+   "body": "Hi Elena,\n\nI looked at Bright Arbor Dental's Google listing and website this morning. 3 things stood out:\n\n1. The owner replied to 25% of reviews. Reply to every review within 2 days.\n2. The phone number on the site differs from the Google profile. Use the same name, address and phone everywhere.\n3. Main content takes 4.1 s to load on mobile. Compress images and defer scripts that block the page.\n\nEach one is a quick fix, and together they help you show up when people near Raleigh search for a dentist.\n\nWant the full one-page audit? It's free, no call needed.\n\nSam Rivera\nStreetlevel Local (demo agency)\n\nReply \"no thanks\" and I won't email again.",
+   "writer": "template",
+   "evidence_keys": [
+    "gbp_replies",
+    "site_nap",
+    "site_speed"
+   ]
+  },
+  {
+   "id": "d-p05",
+   "prospect_id": "p05",
+   "status": "pending",
+   "created_at": "2026-12-15T11:00:00+00:00",
+   "subject": "Tom, 3 quick fixes for Copperline Electric on Google",
+   "body": "Hi Tom,\n\nI looked at Copperline Electric's Google listing and website this morning. 3 things stood out:\n\n1. 9 reviews, while the top 3 nearby average 174. Ask every finished job for a review with a short link.\n2. The owner replied to 9% of reviews. Reply to every review within 2 days.\n3. No LocalBusiness schema on the home page. Add LocalBusiness JSON-LD with name, address, phone and hours.\n\nEach one is a quick fix, and together they help you show up when people near Spokane search for a electrician.\n\nWant the full one-page audit? It's free, no call needed.\n\nSam Rivera\nStreetlevel Local (demo agency)\n\nReply \"no thanks\" and I won't email again.",
+   "writer": "template",
+   "evidence_keys": [
+    "gbp_reviews",
+    "gbp_replies",
+    "site_schema"
+   ]
+  },
+  {
+   "id": "d-p07",
+   "prospect_id": "p07",
+   "status": "pending",
+   "created_at": "2026-12-15T11:00:00+00:00",
+   "subject": "Luis, 3 quick fixes for Gearhouse Auto Repair on Google",
+   "body": "Hi Luis,\n\nI looked at Gearhouse Auto Repair's Google listing and website this morning. 3 things stood out:\n\n1. The owner replied to 22% of reviews. Reply to every review within 2 days.\n2. The phone number on the site differs from the Google profile. Use the same name, address and phone everywhere.\n3. No LocalBusiness schema on the home page. Add LocalBusiness JSON-LD with name, address, phone and hours.\n\nEach one is a quick fix, and together they help you show up when people near Fort Worth search for a mechanic.\n\nWant the full one-page audit? It's free, no call needed.\n\nSam Rivera\nStreetlevel Local (demo agency)\n\nReply \"no thanks\" and I won't email again.",
+   "writer": "template",
+   "evidence_keys": [
+    "gbp_replies",
+    "site_nap",
+    "site_schema"
+   ]
+  },
+  {
+   "id": "d-p08",
+   "prospect_id": "p08",
+   "status": "pending",
+   "created_at": "2026-12-15T11:00:00+00:00",
+   "subject": "Aaron, 3 quick fixes for Quietnest Pest Control on Google",
+   "body": "Hi Aaron,\n\nI looked at Quietnest Pest Control's Google listing and website this morning. 3 things stood out:\n\n1. 31 reviews, while the top 3 nearby average 225. Ask every finished job for a review with a short link.\n2. No LocalBusiness schema on the home page. Add LocalBusiness JSON-LD with name, address, phone and hours.\n3. 4 photos on the profile. Add photos of the team, vans and finished jobs.\n\nEach one is a quick fix, and together they help you show up when people near Columbus search for a pest control company.\n\nWant the full one-page audit? It's free, no call needed.\n\nSam Rivera\nStreetlevel Local (demo agency)\n\nReply \"no thanks\" and I won't email again.",
+   "writer": "template",
+   "evidence_keys": [
+    "gbp_reviews",
+    "site_schema",
+    "gbp_photos"
+   ]
+  },
+  {
+   "id": "d-p15",
+   "prospect_id": "p15",
+   "status": "pending",
+   "created_at": "2026-12-15T11:00:00+00:00",
+   "subject": "Victor, 3 quick fixes for Torque Street Garage on Google",
+   "body": "Hi Victor,\n\nI looked at Torque Street Garage's Google listing and website this morning. 3 things stood out:\n\n1. The owner replied to 18% of reviews. Reply to every review within 2 days.\n2. No LocalBusiness schema on the home page. Add LocalBusiness JSON-LD with name, address, phone and hours.\n3. Main content takes 5.8 s to load on mobile. Compress images and defer scripts that block the page.\n\nEach one is a quick fix, and together they help you show up when people near Mesa search for a mechanic.\n\nWant the full one-page audit? It's free, no call needed.\n\nSam Rivera\nStreetlevel Local (demo agency)\n\nReply \"no thanks\" and I won't email again.",
+   "writer": "template",
+   "evidence_keys": [
+    "gbp_replies",
+    "site_schema",
+    "site_speed"
+   ]
+  }
+ ],
+ "run": {
+  "started_at": "2026-12-15T11:00:00+00:00",
+  "counts": {
+   "found": 20,
+   "kept": 18,
+   "verified": 16,
+   "audited": 18,
+   "drafts": 7
+  },
+  "events": [
+   {
+    "step": "discover",
+    "level": "skip",
+    "message": "Kettle Creek Plumbing LLC: duplicate of a listing already found"
+   },
+   {
+    "step": "discover",
+    "level": "skip",
+    "message": "SpeedyFix Auto #214: franchise or chain location"
+   },
+   {
+    "step": "discover",
+    "level": "ok",
+    "message": "20 listings found, 18 kept after duplicate and chain checks"
+   },
+   {
+    "step": "verify",
+    "level": "ok",
+    "message": "16 of 18 owner emails verified"
+   },
+   {
+    "step": "audit",
+    "level": "retry",
+    "message": "Try 1 failed (copperlineelectric.example timed out after 10 s), retrying in 0.5 s"
+   },
+   {
+    "step": "audit",
+    "level": "ok",
+    "message": "18 businesses audited (Google profile and website)"
+   },
+   {
+    "step": "draft",
+    "level": "ok",
+    "message": "7 emails drafted, every number checked against the audit"
+   },
+   {
+    "step": "draft",
+    "level": "skip",
+    "message": "Northpaw HVAC: Site and profile are already in good shape"
+   },
+   {
+    "step": "draft",
+    "level": "skip",
+    "message": "Fernbrook Landscapes: Email check says risky, not verified"
+   },
+   {
+    "step": "draft",
+    "level": "skip",
+    "message": "Lantern Electric Services: Email check says invalid, not verified"
+   },
+   {
+    "step": "draft",
+    "level": "skip",
+    "message": "Pinehollow Lawn & Garden: On the opt-out list"
+   },
+   {
+    "step": "draft",
+    "level": "skip",
+    "message": "Fieldguard Pest Solutions: Site and profile are already in good shape"
+   },
+   {
+    "step": "notify",
+    "level": "ok",
+    "message": "Sent the owner a review link for 7 drafts. Nothing goes out without approval."
+   }
+  ],
+  "api_calls": {
+   "places": 23,
+   "site_fetch": 19,
+   "ai_drafts": 0
+  }
+ },
+ "clients": [
+  {
+   "id": "p11",
+   "name": "Cinder & Frost Heating",
+   "city": "Reno",
+   "state": "NV",
+   "trade": "hvac",
+   "billing": {
+    "plan": "Local Growth",
+    "monthly": 650,
+    "stripe": "active",
+    "provider": "Stripe (test mode)"
+   },
+   "months": [
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec"
+   ],
+   "calls": [
+    41,
+    46,
+    52,
+    61,
+    70,
+    77
+   ],
+   "directions": [
+    88,
+    90,
+    97,
+    109,
+    118,
+    131
+   ],
+   "site_clicks": [
+    120,
+    133,
+    151,
+    166,
+    190,
+    204
+   ],
+   "map_pack": {
+    "furnace repair reno": [
+     9,
+     7,
+     5,
+     4,
+     3,
+     2
+    ],
+    "hvac company reno": [
+     12,
+     10,
+     8,
+     6,
+     5,
+     4
+    ]
+   },
+   "done": [
+    "Replied to 38 reviews",
+    "Posted 4 offers",
+    "Fixed the meta description",
+    "Added 22 job photos"
+   ],
+   "headline": "Calls from Google up 10% on last month"
+  },
+  {
+   "id": "p12",
+   "name": "Maple Row Family Dentistry",
+   "city": "Madison",
+   "state": "WI",
+   "trade": "dentist",
+   "billing": {
+    "plan": "Local Growth Plus",
+    "monthly": 900,
+    "stripe": "active",
+    "provider": "Stripe (test mode)"
+   },
+   "months": [
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec"
+   ],
+   "calls": [
+    33,
+    35,
+    39,
+    44,
+    47,
+    55
+   ],
+   "directions": [
+    61,
+    64,
+    70,
+    76,
+    81,
+    90
+   ],
+   "site_clicks": [
+    95,
+    101,
+    118,
+    127,
+    139,
+    150
+   ],
+   "map_pack": {
+    "family dentist madison": [
+     8,
+     8,
+     6,
+     5,
+     4,
+     3
+    ],
+    "emergency dentist madison": [
+     14,
+     11,
+     9,
+     7,
+     6,
+     6
+    ]
+   },
+   "done": [
+    "Added LocalBusiness schema",
+    "Cut mobile load time from 4.2 s to 2.1 s",
+    "Replied to 29 reviews",
+    "Posted 4 updates"
+   ],
+   "headline": "Calls from Google up 17% on last month"
+  }
+ ],
+ "n8n": {
+  "name": "Streetlevel lead engine (demo)",
+  "nodes": [
+   {
+    "parameters": {
+     "rule": {
+      "interval": [
+       {
+        "field": "cronExpression",
+        "expression": "0 6 * * 1-5"
+       }
+      ]
+     }
+    },
+    "id": "6f1c2a10-1d6e-4a51-9f7a-0c2b8d1e0a01",
+    "name": "Weekdays 6am",
+    "type": "n8n-nodes-base.scheduleTrigger",
+    "typeVersion": 1.2,
+    "position": [
+     0,
+     0
+    ]
+   },
+   {
+    "parameters": {
+     "method": "POST",
+     "url": "={{ $env.LEAD_ENGINE_URL }}/api/runs",
+     "options": {
+      "timeout": 120000
+     }
+    },
+    "id": "6f1c2a10-1d6e-4a51-9f7a-0c2b8d1e0a02",
+    "name": "Run pipeline",
+    "type": "n8n-nodes-base.httpRequest",
+    "typeVersion": 4.2,
+    "position": [
+     240,
+     0
+    ],
+    "retryOnFail": true,
+    "maxTries": 3,
+    "waitBetweenTries": 5000
+   },
+   {
+    "parameters": {
+     "conditions": {
+      "options": {
+       "caseSensitive": true,
+       "leftValue": "",
+       "typeValidation": "strict"
+      },
+      "conditions": [
+       {
+        "id": "c1",
+        "leftValue": "={{ $json.counts.drafts }}",
+        "rightValue": 0,
+        "operator": {
+         "type": "number",
+         "operation": "gt"
+        }
+       }
+      ],
+      "combinator": "and"
+     },
+     "options": {}
+    },
+    "id": "6f1c2a10-1d6e-4a51-9f7a-0c2b8d1e0a03",
+    "name": "Drafts waiting?",
+    "type": "n8n-nodes-base.if",
+    "typeVersion": 2,
+    "position": [
+     480,
+     0
+    ]
+   },
+   {
+    "parameters": {
+     "sendTo": "={{ $env.OWNER_EMAIL }}",
+     "subject": "={{ $json.counts.drafts }} outreach drafts are waiting for your OK",
+     "emailType": "text",
+     "message": "=Review them here: {{ $env.LEAD_ENGINE_URL }}/#approvals\nNothing is sent until you approve.",
+     "options": {}
+    },
+    "id": "6f1c2a10-1d6e-4a51-9f7a-0c2b8d1e0a04",
+    "name": "Email owner the review link",
+    "type": "n8n-nodes-base.gmail",
+    "typeVersion": 2.1,
+    "position": [
+     720,
+     0
+    ]
+   },
+   {
+    "parameters": {
+     "rule": {
+      "interval": [
+       {
+        "field": "minutes",
+        "minutesInterval": 15
+       }
+      ]
+     }
+    },
+    "id": "6f1c2a10-1d6e-4a51-9f7a-0c2b8d1e0a05",
+    "name": "Every 15 minutes",
+    "type": "n8n-nodes-base.scheduleTrigger",
+    "typeVersion": 1.2,
+    "position": [
+     0,
+     200
+    ]
+   },
+   {
+    "parameters": {
+     "url": "={{ $env.LEAD_ENGINE_URL }}/api/outbox",
+     "options": {}
+    },
+    "id": "6f1c2a10-1d6e-4a51-9f7a-0c2b8d1e0a06",
+    "name": "Get approved emails",
+    "type": "n8n-nodes-base.httpRequest",
+    "typeVersion": 4.2,
+    "position": [
+     240,
+     200
+    ],
+    "retryOnFail": true,
+    "maxTries": 3,
+    "waitBetweenTries": 5000
+   },
+   {
+    "parameters": {
+     "sendTo": "={{ $json.to }}",
+     "subject": "={{ $json.subject }}",
+     "emailType": "text",
+     "message": "={{ $json.body }}",
+     "options": {}
+    },
+    "id": "6f1c2a10-1d6e-4a51-9f7a-0c2b8d1e0a07",
+    "name": "Send from the outreach inbox",
+    "type": "n8n-nodes-base.gmail",
+    "typeVersion": 2.1,
+    "position": [
+     480,
+     200
+    ]
+   },
+   {
+    "parameters": {
+     "method": "POST",
+     "url": "={{ $env.LEAD_ENGINE_URL }}/api/approvals/{{ $('Get approved emails').item.json.id }}/sent",
+     "options": {}
+    },
+    "id": "6f1c2a10-1d6e-4a51-9f7a-0c2b8d1e0a08",
+    "name": "Mark as sent",
+    "type": "n8n-nodes-base.httpRequest",
+    "typeVersion": 4.2,
+    "position": [
+     720,
+     200
+    ]
+   }
+  ],
+  "connections": {
+   "Weekdays 6am": {
+    "main": [
+     [
+      {
+       "node": "Run pipeline",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Run pipeline": {
+    "main": [
+     [
+      {
+       "node": "Drafts waiting?",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Drafts waiting?": {
+    "main": [
+     [
+      {
+       "node": "Email owner the review link",
+       "type": "main",
+       "index": 0
+      }
+     ],
+     []
+    ]
+   },
+   "Every 15 minutes": {
+    "main": [
+     [
+      {
+       "node": "Get approved emails",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Get approved emails": {
+    "main": [
+     [
+      {
+       "node": "Send from the outreach inbox",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Send from the outreach inbox": {
+    "main": [
+     [
+      {
+       "node": "Mark as sent",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   }
+  },
+  "settings": {
+   "executionOrder": "v1",
+   "timezone": "America/Chicago"
+  },
+  "pinData": {}
+ }
+}
