@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Streetlevel: local SEO lead engine (demo)</title>
+  <meta name="description" content="Demo: finds local service businesses, audits their Google profile and website, drafts outreach that waits for approval, and reports to clients. Python, FastAPI and n8n.">
+  <link rel="preload" href="fonts/ibm-plex-sans-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2c-6 0-10 4.5-10 10 0 7.5 10 18 10 18s10-10.5 10-18c0-5.5-4-10-10-10z' fill='%23f2c230'/%3E%3Ccircle cx='16' cy='12' r='4' fill='%23262b31'/%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="top">
+    <div class="top-row">
+      <div class="brand">
+        <svg width="26" height="30" viewBox="0 0 32 36" aria-hidden="true"><path d="M16 1C8.8 1 4 6.4 4 13c0 9 12 22 12 22s12-13 12-22C28 6.4 23.2 1 16 1z" fill="#f2c230"/><circle cx="16" cy="13" r="5" fill="#262b31"/></svg>
+        Streetlevel <small>lead engine</small>
+      </div>
+      <nav aria-label="Sections">
+        <a href="#board" data-view="board">Board</a>
+        <a href="#approvals" data-view="approvals">Approvals <span class="badge" id="badge">0</span></a>
+        <a href="#clients" data-view="clients">Client reports</a>
+        <a href="#log" data-view="log">Run log</a>
+      </nav>
+      <span class="spacer"></span>
+      <span class="demo-note">Demo with made-up businesses</span>
+      <button class="run-btn" id="run">Run pipeline</button>
+    </div>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <p class="foot">Every business, person, phone number and domain here is invented. Built with Python, FastAPI, SQLite and n8n by Vaibhav Kumar.</p>
+  <div id="layer"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
