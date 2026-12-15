@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "p01",
+    "name": "Kettle Creek Plumbing",
+    "trade": "plumber",
+    "city": "Boise",
+    "state": "ID",
+    "tz_offset": -7,
+    "phone": "(208) 555-0101",
+    "website": "https://kettlecreekplumbing.example",
+    "gbp": {
+      "primary_category": "Plumber",
+      "hours_set": true,
+      "photos": 57,
+      "reviews": 23,
+      "rating": 4.7,
+      "review_response_rate": 0.13,
+      "last_post_days": 208,
+      "description": true,
+      "services_listed": true
+    },
+    "site": {
+      "ssl": true,
+      "title": "Home | Kettle Creek Plumbing",
+      "meta_description": "Kettle Creek Plumbing serves Boise and nearby areas. Call for same-week service.",
+      "h1": "Boise's trusted plumber",
+      "localbusiness_schema": false,
+      "nap_matches_gbp": true,
+      "mobile_lcp_s": 3.8,
+      "click_to_call": true
+    },
+    "competitors": [
+      {
+        "name": "Redline Plumber Pros",
+        "rating": 4.7,
+        "reviews": 253
+      },
+      {
+        "name": "Evergreen Plumber Co.",
+        "rating": 4.5,
+        "reviews": 216
+      },
+      {
+        "name": "Prairie Plumber Group",
+        "rating": 4.6,
+        "reviews": 136
+      }
+    ],
+    "owner": {
+      "first_name": "Dana",
+      "email": "dana@kettlecreekplumbing.example",
+      "email_status": "verified"
+    },
+    "is_chain": false,
+    "opted_out": false,
+    "history": null
+  },
+  {
+    "id": "p02",
+    "name": "Ridgeback Roofing Co.",
+    "trade": "roofer",
+    "city": "Tulsa",
+    "state": "OK",
+    "tz_offset": -6,
+    "phone": "(918) 555-0102",
+    "website": "https://ridgebackroofingco.example",
+    "gbp": {
+      "primary_category": "Roofing contractor",
+      "hours_set": true,
+      "photos": 5,
+      "reviews": 41,
+      "rating": 4.7,
+      "review_response_rate": 0.03,
+      "last_post_days": null,
+      "description": true,
+      "services_listed": true
+    },
+    "site": {
+      "ssl": true,
+      "title": "Roofer in Tulsa, OK | Ridgeback Roofing Co.",
+      "meta_description": null,
+      "h1": "Tulsa's trusted roofer",
+      "localbusiness_schema": false,
+      "nap_matches_gbp": true,
+      "mobile_lcp_s": 1.4,
+      "click_to_call": false
+    },
+    "competitors": [
+      {
+        "name": "Trueline Roofing Pros",
+        "rating": 4.7,
+        "reviews": 128
+      },
+      {
+        "name": "Granite Roofing Co.",
+        "rating": 4.5,
+        "reviews": 228
+      },
+      {
+        "name": "Redline Roofing Group",
+        "rating": 4.7,
+        "reviews": 254
+      }
+    ],
+    "owner": {
+      "first_name": "Marcus",
+      "email": "marcus@ridgebackroofingco.example",
+      "email_status": "verified"
+    },
+    "is_chain": false,
+    "opted_out": false,
+    "history": null
+  },
+  {
+    "id": "p03",
+    "name": "Northpaw HVAC",
+    "trade": "hvac",
+    "city": "Omaha",
+    "state": "NE",
+    "tz_offset": -6,
+    "phone": "(402) 555-0103",
+    "website": "https://northpawhvac.example",
+    "gbp": {
+      "primary_category": "HVAC contractor",
+      "hours_set": true,
+      "photos": 22,
+      "reviews": 212,
+      "rating": 4.5,
+      "review_response_rate": 0.86,
+      "last_post_days": 161,
+      "description": true,
+      "services_listed": true
+    },
+    "site": {
+      "ssl": true,
+      "title": "HVAC in Omaha, NE | Northpaw HVAC",
+      "meta_description": "Northpaw HVAC serves Omaha and nearby areas. Call for same-week service.",
+      "h1": "Omaha's trusted HVAC",
+      "localbusiness_schema": false,
+      "nap_matches_gbp": true,
+      "mobile_lcp_s": 2.1,
+      "click_to_call": true
+    },
+    "competitors": [
+      {
+        "name": "Prairie HVAC Pros",
+        "rating": 4.7,
+        "reviews": 207
+      },
+      {
+        "name": "Cityline HVAC Co.",
+        "rating": 4.9,
+        "reviews": 122
+      },
+      {
+        "name": "Cityline HVAC Group",
+        "rating": 4.7,
+        "reviews": 252
+      }
+    ],
+    "owner": {
+      "first_name": "Priya",
+      "email": "priya@northpawhvac.example",
+      "email_status": "verified"
+    },
+    "is_chain": false,
+    "opted_out": false,
+    "history": null
+  },
+  {
+    "id": "p04",
+    "name": "Bright Arbor Dental",
+    "trade": "dentist",
+    "city": "Raleigh",
+    "state": "NC",
+    "tz_offset": -5,
+    "phone": "(919) 555-0104",
+    "website": "https://brightarbordental.example",
+    "gbp": {
+      "primary_category": "Medical clinic",
+      "hours_set": true,
+      "photos": 21,
+      "reviews": 132,
+      "rating": 4.8,
+      "review_response_rate": 0.25,
+      "last_post_days": 5,
+      "description": false,
+      "services_listed": true
+    },
+    "site": {
+      "ssl": true,
+      "title": "Dentist in Raleigh, NC | Bright Arbor Dental",
+      "meta_description": "Bright Arbor Dental serves Raleigh and nearby areas. Call for same-week service.",
+      "h1": "Raleigh's trusted dentist",
+      "localbusiness_schema": true,
+      "nap_matches_gbp": false,
+      "mobile_lcp_s": 4.1,
+      "click_to_call": true
+    },
+    "competitors": [
+      {
+        "name": "Fairway Dentist Pros",
+        "rating": 4.8,
+        "reviews": 192
+      },
+      {
+        "name": "Liberty Dentist Co.",
+        "rating": 4.6,
+        "reviews": 216
+      },
+      {
+        "name": "Evergreen Dentist Group",
+        "rating": 4.5,
+        "reviews": 157
+      }
+    ],
+    "owner": {
+      "first_name": "Elena",
+      "email": "elena@brightarbordental.example",
+      "email_status": "verified"
+    },
+    "is_chain": false,
+    "opted_out": false,
+    "history": null
+  },
+  {
+    "id": "p05",
+    "name": "Copperline Electric",
+    "trade": "electrician",
+    "city": "Spokane",
+    "state": "WA",
+    "tz_offset": -8,
+    "phone": "(509) 555-0105",
+    "website": "https://copperlineelectric.example",
+    "gbp": {
+      "primary_category": "Electrician",
+      "hours_set": false,
+      "photos": 4,
+      "reviews": 9,
+      "rating": 4.0,
+      "review_response_rate": 0.09,
+      "last_post_days": 79,
+      "description": true,
+      "services_listed": true
+    },
+    "site": {
+      "ssl": false,
+      "title": "Home | Copperline Electric",
+      "meta_description": "Copperline Electric serves Spokane and nearby areas. Call for same-week service.",
+      "h1": null,
+      "localbusiness_schema": false,
+      "nap_matches_gbp": true,
+      "mobile_lcp_s": 2.0,
+      "click_to_call": false
+    },
+    "competitors": [
+      {
+        "name": "Redline Electrician Pros",
+        "rating": 4.7,
+        "reviews": 238
+      },
+      {
+        "name": "Beacon Electrician Co.",
+        "rating": 4.7,
+        "reviews": 162
+      },
+      {
+        "name": "Trueline Electrician Group",
+        "rating": 4.7,
+        "reviews": 122
+      }
+    ],
+    "owner": {
+      "first_name": "Tom",
+      "email": "tom@copperlineelectric.example",
+      "email_status": "verified"
+    },
+    "is_chain": false,
+    "opted_out": false,
+    "history": null
+  },
+  {
+    "id": "p06",
+    "name": "Fernbrook Landscapes",
+    "trade": "landscaper",
+    "city": "Knoxville",
+    "state": "TN",
+    "tz_offset": -5,
+    "phone": "(865) 555-0106",
+    "website": "https://fernbrooklandscapes.example",
+    "gbp": {
+      "primary_category": "Landscaper",
+      "hours_set": true,
+      "photos": 48,
+      "reviews": 120,
+      "rating": 4.9,
+      "review_response_rate": 0.71,
+      "last_post_days": null,
+      "description": true,
+      "services_listed": false
+    },
+    "site": {
+      "ssl": true,
+      "title": "Landscaper in Knoxville, TN | Fernbrook Landscapes",
+      "meta_description": "Fernbrook Landscapes serves Knoxville and nearby areas. Call for same-week service.",
+      "h1": "Knoxville's trusted landscaper",
+      "localbusiness_schema": false,
+      "nap_matches_gbp": true,
+      "mobile_lcp_s": 5.8,
+      "click_to_call": true
+    },
+    "competitors": [
+      {
+        "name": "Liberty Landscaper Pros",
+        "rating": 4.7,
+        "reviews": 143
+      },
+      {
+        "name": "Redline Landscaper Co.",
+        "rating": 4.7,
+        "reviews": 137
+      },
+      {
+        "name": "Redline Landscaper Group",
+        "rating": 4.6,
+        "reviews": 240
+      }
+    ],
+    "owner": {
+      "first_name": "Grace",
+      "email": "grace@fernbrooklandscapes.example",
+      "email_status": "risky"
+    },
+    "is_chain": false,
+    "opted_out": false,
+    "history": null
+  },
+  {
+    "id": "p07",
+    "name": "Gearhouse Auto Repair",
+    "trade": "auto repair",
+    "city": "Fort Worth",
+    "state": "TX",
+    "tz_offset": -6,
+    "phone": "(817) 555-0107",
+    "website": "https://gearhouseautorepair.example",
+    "gbp": {
+      "primary_category": "Auto repair shop",
+      "hours_set": true,
+      "photos": 36,
+      "reviews": 118,
+      "rating": 4.5,
+      "review_response_rate": 0.22,
+      "last_post_days": 16,
+      "description": true,
+      "services_listed": true
+    },
+    "site": {
+      "ssl": true,
+      "title": "Home | Gearhouse Auto Repair",
+      "meta_description": "Gearhouse Auto Repair serves Fort Worth and nearby areas. Call for same-week service.",
+      "h1": "Fort Worth's trusted auto repair",
+      "localbusiness_schema": false,
+      "nap_matches_gbp": false,
+      "mobile_lcp_s": 1.6,
+      "click_to_call": true
+    },
+    "competitors": [
+      {
+        "name": "Ironwood Auto Pros",
+        "rating": 4.6,
+        "reviews": 95
+      },
+      {
+        "name": "Silverleaf Auto Co.",
+        "rating": 4.8,
+        "reviews": 173
+      },
+      {
+        "name": "Keystone Auto Group",
+        "rating": 4.6,
+        "reviews": 178
+      }
+    ],
+    "owner": {
+      "first_name": "Luis",
+      "email": "luis@gearhouseautorepair.example",
+      "email_status": "verified"
+    },
+    "is_chain": false,
+    "opted_out": false,
+    "history": null
+  },
+  {
+    "id": "p08",
+    "name": "Quietnest Pest Control",
+    "trade": "pest control",
+    "city": "Columbus",
+    "state": "OH",
+    "tz_offset": -5,
+    "phone": "(614) 555-0108",
+    "website": "https://quietnestpestcontrol.example",
+    "gbp": {
+      "primary_category": "Pest control service",
+      "hours_set": true,
+      "photos": 4,
+      "reviews": 31,
+      "rating": 4.4,
+      "review_response_rate": 0.9,
+      "last_post_days": null,
+      "description": false,
+      "services_listed": true
+    },
+    "site": {
+      "ssl": true,
+      "title": "Pest Control in Columbus, OH | Quietnest Pest Control",
+      "meta_description": null,
+      "h1": "Columbus's trusted pest control",
+      "localbusiness_schema": false,
+      "nap_matches_gbp": true,
+      "mobile_lcp_s": 1.6,
+      "click_to_call": true
+    },
+    "competitors": [
+      {
+        "name": "Beacon Pest Pros",
+        "rating": 4.7,
+        "reviews": 200
+      },
+      {
+        "name": "Cityline Pest Co.",
+        "rating": 4.9,
+        "reviews": 245
+      },
+      {
+        "name": "Beacon Pest Group",
+        "rating": 4.8,
+        "reviews": 230
+      }
+    ],
+    "owner": {
+      "first_name": "Aaron",
+      "email": "aaron@quietnestpestcontrol.example",
+      "email_status": "verified"
+    },
+    "is_chain": false,
+    "opted_out": false,
+    "history": null
+  },
+  {
+    "id": "p09",
+    "name": "Bluewater Pipe & Drain",
+    "trade": "plumber",
+    "city": "Tacoma",
+    "state": "WA",
+    "tz_offset": -8,
+    "phone": "(253) 555-0109",
+    "website": "https://bluewaterpipeanddrain.example",
+    "gbp": {
+      "primary_category": "Plumber",
+      "hours_set": true,
+      "photos": 33,
+      "reviews": 96,
+      "rating": 4.6,
+      "review_response_rate": 0.07,
+      "last_post_days": 163,
+      "description": true,
+      "services_listed": true
+    },
+    "site": {
+      "ssl": true,
+      "title": "Plumber in Tacoma, WA | Bluewater Pipe & Drain",
+      "meta_description": "Bluewater Pipe & Drain serves Tacoma and nearby areas. Call for same-week service.",
+      "h1": "Tacoma's trusted plumber",
+      "localbusiness_schema": true,
+      "nap_matches_gbp": true,
+      "mobile_lcp_s": 5.1,
+      "click_to_call": true
+    },
+    "competitors": [
+      {
+        "name": "Liberty Plumber Pros",
+        "rating": 4.6,
+        "reviews": 174
+      },
+      {
+        "name": "Beacon Plumber Co.",
+        "rating": 4.6,
+        "reviews": 170
+      },
+      {
+        "name": "Ironwood Plumber Group",
+        "rating": 4.7,
+        "reviews": 118
+      }
+    ],
+    "owner": {
+      "first_name": "Nina",
+      "email": "nina@bluewaterpipeanddrain.example",
+      "email_status": "verified"
+    },
+    "is_chain": false,
+    "opted_out": false,
+    "history": "sent"
+  },
+  {
+    "id": "p10",
+    "name": "Summit Shingle Roofing",
+    "trade": "roofer",
+    "city": "Colorado Springs",
+    "state": "CO",
+    "tz_offset": -7,
+    "phone": "(719) 555-0110",
+    "website": "https://summitshingleroofing.example",
+    "gbp": {
+      "primary_category": "Contractor",
+      "hours_set": true,
+      "photos": 2,
+      "reviews": 18,
+      "rating": 4.0,
+      "review_response_rate": 0.15,
+      "last_post_days": null,
+      "description": true,
+      "services_listed": true
+    },
+    "site": {
+      "ssl": true,
+      "title": "Home | Summit Shingle Roofing",
+      "meta_description": "Summit Shingle Roofing serves Colorado Springs and nearby areas. Call for same-week service.",
+      "h1": "Colorado Springs's trusted roofer",
+      "localbusiness_schema": false,
+      "nap_matches_gbp": true,
+      "mobile_lcp_s": 1.4,
+      "click_to_call": true
+    },
+    "competitors": [
+      {
+        "name": "Prairie Roofing Pros",
+        "rating": 4.6,
+        "reviews": 207
+      },
+      {
+        "name": "Crestview Roofing Co.",
+        "rating": 4.9,
+        "reviews": 152
+      },
+      {
+        "name": "Fairway Roofing Group",
+        "rating": 4.6,
+        "reviews": 192
+      }
+    ],
+    "owner": {
+      "first_name": "Caleb",
+      "email": "caleb@summitshingleroofing.example",
+      "email_status": "verified"
+    },
+    "is_chain": false,
+    "opted_out": false,
+    "history": "replied"
+  },
+  {
+    "id": "p11",
+    "name": "Cinder & Frost Heating",
+    "trade": "hvac",
+    "city": "Reno",
+    "state": "NV",
+    "tz_offset": -8,
+    "phone": "(775) 555-0111",
+    "website": "https://cinderandfrostheating.example",
+    "gbp": {
+      "primary_category": "HVAC contractor",
+      "hours_set": true,
+      "photos": 45,
+      "reviews": 301,
+      "rating": 4.5,
+      "review_response_rate": 0.91,
+      "last_post_days": 128,
+      "description": true,
+      "services_listed": true
+    },
+    "site": {
+      "ssl": true,
+      "title": "HVAC in Reno, NV | Cinder & Frost Heating",
+      "meta_description": null,
+      "h1": "Reno's trusted HVAC",
+      "localbusiness_schema": true,
+      "nap_matches_gbp": true,
+      "mobile_lcp_s": 1.5,
+      "click_to_call": true
+    },
+    "competitors": [
+      {
+        "name": "Evergreen HVAC Pros",
+        "rating": 4.7,
+        "reviews": 188
+      },
+      {
+        "name": "Trueline HVAC Co.",
+        "rating": 4.8,
+        "reviews": 113
+      },
+      {
+        "name": "Ironwood HVAC Group",
+        "rating": 4.7,
+        "reviews": 144
+      }
+    ],
+    "owner": {
+      "first_name": "Rosa",
+      "email": "rosa@cinderandfrostheating.example",
+      "email_status": "verified"
+    },
+    "is_chain": false,
+    "opted_out": false,
+    "history": "client"
+  },
+  {
+    "id": "p12",
+    "name": "Maple Row Family Dentistry",
+    "trade": "dentist",
+    "city": "Madison",
+    "state": "WI",
+    "tz_offset": -6,
+    "phone": "(608) 555-0112",
+    "website": "https://maplerowfamilydentistry.example",
+    "gbp": {
+      "primary_category": "Dentist",
+      "hours_set": true,
+      "photos": 22,
+      "reviews": 146,
+      "rating": 4.9,
+      "review_response_rate": 0.08,
+      "last_post_days": null,
+      "description": true,
+      "services_listed": true
+    },
+    "site": {
+      "ssl": true,
+      "title": "Dentist in Madison, WI | Maple Row Family Dentistry",
+      "meta_description": "Maple Row Family Dentistry serves Madison and nearby areas. Call for same-week service.",
+      "h1": "Madison's trusted dentist",
+      "localbusiness_schema": false,
+      "nap_matches_gbp": true,
+      "mobile_lcp_s": 4.8,
+      "click_to_call": true
+    },
+    "competitors": [
+      {
+        "name": "Keystone Dentist Pros",
+        "rating": 4.8,
+        "reviews": 107
+      },
+      {
+        "name": "Keystone Dentist Co.",
+        "rating": 4.5,
+        "reviews": 247
+      },
+      {
+        "name": "Ironwood Dentist Group",
+        "rating": 4.8,
+        "reviews": 214
+      }
+    ],
+    "owner": {
+      "first_name": "Owen",
+      "email": "owen@maplerowfamilydentistry.example",
+      "email_status": "verified"
+    },
+    "is_chain": false,
+    "opted_out": false,
+    "history": "client"
+  },
+  {
+    "id": "p13",
+    "name": "Lantern Electric Services",
+    "trade": "electrician",
+    "city": "Chattanooga",
+    "state": "TN",
+    "tz_offset": -5,
+    "phone": "(423) 555-0113",
+    "website": "https://lanternelectricservices.example",
+    "gbp": {
+      "primary_category": "Electrician",
+      "hours_set": true,
+      "photos": 45,
+      "reviews": 27,
+      "rating": 4.5,
+      "review_response_rate": 0.18,
+      "last_post_days": null,
+      "description": true,
+      "services_listed": true
+    },
+    "site": {
+      "ssl": true,
+      "title": "Home | Lantern Electric Services",
+      "meta_description": "Lantern Electric Services serves Chattanooga and nearby areas. Call for same-week service.",
+      "h1": "Chattanooga's trusted electrician",
+      "localbusiness_schema": false,
+      "nap_matches_gbp": false,
+      "mobile_lcp_s": 2.4,
+      "click_to_call": true
+    },
+    "competitors": [
+      {
+        "name": "Trueline Electrician Pros",
+        "rating": 4.8,
+        "reviews": 164
+      },
+      {
+        "name": "Liberty Electrician Co.",
+        "rating": 4.9,
+        "reviews": 212
+      },
+      {
+        "name": "Beacon Electrician Group",
+        "rating": 4.5,
+        "reviews": 102
+      }
+    ],
+    "owner": {
+      "first_name": "Keisha",
+      "email": "keisha@lanternelectricservices.example",
+      "email_status": "invalid"
+    },
+    "is_chain": false,
+    "opted_out": false,
+    "history": null
+  },
+  {
+    "id": "p14",
+    "name": "Pinehollow Lawn & Garden",
+    "trade": "landscaper",
+    "city": "Lexington",
+    "state": "KY",
+    "tz_offset": -5,
+    "phone": "(859) 555-0114",
+    "website": "https://pinehollowlawnandgarden.example",
+    "gbp": {
+      "primary_category": "Landscaper",
+      "hours_set": false,
+      "photos": 56,
+      "reviews": 14,
+      "rating": 4.1,
+      "review_response_rate": 0.93,
+      "last_post_days": 76,
+      "description": true,
+      "services_listed": false
+    },
+    "site": {
+      "ssl": true,
+      "title": "Landscaper in Lexington, KY | Pinehollow Lawn & Garden",
+      "meta_description": "Pinehollow Lawn & Garden serves Lexington and nearby areas. Call for same-week service.",
+      "h1": "Lexington's trusted landscaper",
+      "localbusiness_schema": false,
+      "nap_matches_gbp": true,
+      "mobile_lcp_s": 1.9,
+      "click_to_call": false
+    },
+    "competitors": [
+      {
+        "name": "Trueline Landscaper Pros",
+        "rating": 4.7,
+        "reviews": 216
+      },
+      {
+        "name": "Apex Landscaper Co.",
+        "rating": 4.9,
+        "reviews": 138
+      },
+      {
+        "name": "Crestview Landscaper Group",
+        "rating": 4.8,
+        "reviews": 167
+      }
+    ],
+    "owner": {
+      "first_name": "Henry",
+      "email": "henry@pinehollowlawnandgarden.example",
+      "email_status": "verified"
+    },
+    "is_chain": false,
+    "opted_out": true,
+    "history": null
+  },
+  {
+    "id": "p15",
+    "name": "Torque Street Garage",
+    "trade": "auto repair",
+    "city": "Mesa",
+    "state": "AZ",
+    "tz_offset": -7,
+    "phone": "(480) 555-0115",
+    "website": "https://torquestreetgarage.example",
+    "gbp": {
+      "primary_category": "Auto repair shop",
+      "hours_set": true,
+      "photos": 60,
+      "reviews": 151,
+      "rating": 4.6,
+      "review_response_rate": 0.18,
+      "last_post_days": 138,
+      "description": true,
+      "services_listed": true
+    },
+    "site": {
+      "ssl": true,
+      "title": "Auto Repair in Mesa, AZ | Torque Street Garage",
+      "meta_description": null,
+      "h1": "Mesa's trusted auto repair",
+      "localbusiness_schema": false,
+      "nap_matches_gbp": true,
+      "mobile_lcp_s": 5.8,
+      "click_to_call": true
+    },
+    "competitors": [
+      {
+        "name": "Crestview Auto Pros",
+        "rating": 4.8,
+        "reviews": 138
+      },
+      {
+        "name": "Crestview Auto Co.",
+        "rating": 4.8,
+        "reviews": 98
+      },
+      {
+        "name": "Liberty Auto Group",
+        "rating": 4.6,
+        "reviews": 115
+      }
+    ],
+    "owner": {
+      "first_name": "Victor",
+      "email": "victor@torquestreetgarage.example",
+      "email_status": "verified"
+    },
+    "is_chain": false,
+    "opted_out": false,
+    "history": null
+  },
+  {
+    "id": "p16",
+    "name": "Fieldguard Pest Solutions",
+    "trade": "pest control",
+    "city": "Greenville",
+    "state": "SC",
+    "tz_offset": -5,
+    "phone": "(864) 555-0116",
+    "website": "https://fieldguardpestsolutions.example",
+    "gbp": {
+      "primary_category": "Pest control service",
+      "hours_set": true,
+      "photos": 26,
+      "reviews": 143,
+      "rating": 4.5,
+      "review_response_rate": 0.85,
+      "last_post_days": 157,
+      "description": true,
+      "services_listed": true
+    },
+    "site": {
+      "ssl": true,
+      "title": "Pest Control in Greenville, SC | Fieldguard Pest Solutions",
+      "meta_description": "Fieldguard Pest Solutions serves Greenville and nearby areas. Call for same-week service.",
+      "h1": "Greenville's trusted pest control",
+      "localbusiness_schema": true,
+      "nap_matches_gbp": true,
+      "mobile_lcp_s": 1.4,
+      "click_to_call": true
+    },
+    "competitors": [
+      {
+        "name": "Liberty Pest Pros",
+        "rating": 4.8,
+        "reviews": 217
+      },
+      {
+        "name": "Beacon Pest Co.",
+        "rating": 4.5,
+        "reviews": 185
+      },
+      {
+        "name": "Trueline Pest Group",
+        "rating": 4.6,
+        "reviews": 250
+      }
+    ],
+    "owner": {
+      "first_name": "Monica",
+      "email": "monica@fieldguardpestsolutions.example",
+      "email_status": "verified"
+    },
+    "is_chain": false,
+    "opted_out": false,
+    "history": null
+  },
+  {
+    "id": "p17",
+    "name": "Harborview Smiles",
+    "trade": "dentist",
+    "city": "Portland",
+    "state": "ME",
+    "tz_offset": -5,
+    "phone": "(207) 555-0117",
+    "website": "https://harborviewsmiles.example",
+    "gbp": {
+      "primary_category": "Dentist",
+      "hours_set": true,
+      "photos": 43,
+      "reviews": 129,
+      "rating": 4.7,
+      "review_response_rate": 0.15,
+      "last_post_days": null,
+      "description": false,
+      "services_listed": true
+    },
+    "site": {
+      "ssl": true,
+      "title": "Dentist in Portland, ME | Harborview Smiles",
+      "meta_description": "Harborview Smiles serves Portland and nearby areas. Call for same-week service.",
+      "h1": "Portland's trusted dentist",
+      "localbusiness_schema": false,
+      "nap_matches_gbp": true,
+      "mobile_lcp_s": 4.1,
+      "click_to_call": true
+    },
+    "competitors": [
+      {
+        "name": "Redline Dentist Pros",
+        "rating": 4.6,
+        "reviews": 258
+      },
+      {
+        "name": "Trueline Dentist Co.",
+        "rating": 4.8,
+        "reviews": 237
+      },
+      {
+        "name": "Redline Dentist Group",
+        "rating": 4.9,
+        "reviews": 108
+      }
+    ],
+    "owner": {
+      "first_name": "Julia",
+      "email": "julia@harborviewsmiles.example",
+      "email_status": "verified"
+    },
+    "is_chain": false,
+    "opted_out": false,
+    "history": "sent"
+  },
+  {
+    "id": "p18",
+    "name": "Oakridge Climate Pros",
+    "trade": "hvac",
+    "city": "Little Rock",
+    "state": "AR",
+    "tz_offset": -6,
+    "phone": "(501) 555-0118",
+    "website": "https://oakridgeclimatepros.example",
+    "gbp": {
+      "primary_category": "HVAC contractor",
+      "hours_set": true,
+      "photos": 5,
+      "reviews": 12,
+      "rating": 4.0,
+      "review_response_rate": 0.21,
+      "last_post_days": null,
+      "description": true,
+      "services_listed": true
+    },
+    "site": {
+      "ssl": true,
+      "title": "Home | Oakridge Climate Pros",
+      "meta_description": "Oakridge Climate Pros serves Little Rock and nearby areas. Call for same-week service.",
+      "h1": "Little Rock's trusted HVAC",
+      "localbusiness_schema": false,
+      "nap_matches_gbp": true,
+      "mobile_lcp_s": 1.6,
+      "click_to_call": false
+    },
+    "competitors": [
+      {
+        "name": "Evergreen HVAC Pros",
+        "rating": 4.5,
+        "reviews": 231
+      },
+      {
+        "name": "Apex HVAC Co.",
+        "rating": 4.6,
+        "reviews": 241
+      },
+      {
+        "name": "Evergreen HVAC Group",
+        "rating": 4.7,
+        "reviews": 242
+      }
+    ],
+    "owner": {
+      "first_name": "Derek",
+      "email": "derek@oakridgeclimatepros.example",
+      "email_status": "verified"
+    },
+    "is_chain": false,
+    "opted_out": false,
+    "history": "replied_no"
+  },
+  {
+    "id": "p90",
+    "name": "Kettle Creek Plumbing LLC",
+    "trade": "plumber",
+    "city": "Boise",
+    "state": "ID",
+    "tz_offset": -7,
+    "phone": "(208) 555-0101",
+    "website": "https://kettlecreekplumbing.example",
+    "gbp": {
+      "primary_category": "Plumber",
+      "hours_set": true,
+      "photos": 57,
+      "reviews": 23,
+      "rating": 4.7,
+      "review_response_rate": 0.13,
+      "last_post_days": 208,
+      "description": true,
+      "services_listed": true
+    },
+    "site": {
+      "ssl": true,
+      "title": "Home | Kettle Creek Plumbing",
+      "meta_description": "Kettle Creek Plumbing serves Boise and nearby areas. Call for same-week service.",
+      "h1": "Boise's trusted plumber",
+      "localbusiness_schema": false,
+      "nap_matches_gbp": true,
+      "mobile_lcp_s": 3.8,
+      "click_to_call": true
+    },
+    "competitors": [
+      {
+        "name": "Redline Plumber Pros",
+        "rating": 4.7,
+        "reviews": 253
+      },
+      {
+        "name": "Evergreen Plumber Co.",
+        "rating": 4.5,
+        "reviews": 216
+      },
+      {
+        "name": "Prairie Plumber Group",
+        "rating": 4.6,
+        "reviews": 136
+      }
+    ],
+    "owner": {
+      "first_name": "Dana",
+      "email": "dana@kettlecreekplumbing.example",
+      "email_status": "verified"
+    },
+    "is_chain": false,
+    "opted_out": false,
+    "history": null
+  },
+  {
+    "id": "p91",
+    "name": "SpeedyFix Auto #214",
+    "trade": "auto repair",
+    "city": "Fort Worth",
+    "state": "TX",
+    "tz_offset": -6,
+    "phone": "(208) 555-0191",
+    "website": "https://speedyfixauto.example/locations/214",
+    "gbp": {
+      "primary_category": "Auto repair shop",
+      "hours_set": true,
+      "photos": 36,
+      "reviews": 118,
+      "rating": 4.5,
+      "review_response_rate": 0.22,
+      "last_post_days": 16,
+      "description": true,
+      "services_listed": true
+    },
+    "site": {
+      "ssl": true,
+      "title": "Home | Gearhouse Auto Repair",
+      "meta_description": "Gearhouse Auto Repair serves Fort Worth and nearby areas. Call for same-week service.",
+      "h1": "Fort Worth's trusted auto repair",
+      "localbusiness_schema": false,
+      "nap_matches_gbp": false,
+      "mobile_lcp_s": 1.6,
+      "click_to_call": true
+    },
+    "competitors": [
+      {
+        "name": "Ironwood Auto Pros",
+        "rating": 4.6,
+        "reviews": 95
+      },
+      {
+        "name": "Silverleaf Auto Co.",
+        "rating": 4.8,
+        "reviews": 173
+      },
+      {
+        "name": "Keystone Auto Group",
+        "rating": 4.6,
+        "reviews": 178
+      }
+    ],
+    "owner": {
+      "first_name": null,
+      "email": null,
+      "email_status": null
+    },
+    "is_chain": true,
+    "opted_out": false,
+    "history": null
+  }
+]
